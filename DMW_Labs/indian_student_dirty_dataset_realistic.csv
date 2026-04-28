@@ -1,0 +1,1001 @@
+Student_ID,Name,Age,Gender,Caste_Category,City,State,College_Name,Course,Department,Admission_Year,Year_of_Study,CGPA,Attendance_Percentage,Annual_Fees,Scholarship_Status,Hostel_Resident
+1,Student_1,21.0,,ST,Solapur,,Savitribai Phule Pune University,BSc,AIDS,,5.0,8.5,95.0,0.0,,Y
+2,Student_2,,nan,SC,Nashik,maharashtra,Savitribai Phule Pune University,BSc,Computer,2023.0,5.0,7.9,55.0,90000.0,yes,
+3,Student_3,20.0,Male,SC,mumbai,Kerala,IIT Bombay,B.Tech,AIDS,2019.0,4.0,-1.0,95.0,120000.0,No,No
+4,Student_4,20.0,Female,,Nashik,Uttar Pradesh,Savitribai Phule Pune University,BSc,Civil,2023.0,4.0,6.8,55.0,45000.0,yes,Yes
+5,Student_5,200.0,nan,SC,Mumbai,Gujarat,Government Polytechnic Pune,MBA,AI&DS,2021.0,2.0,-1.0,65.0,35000.0,,N
+6,Student_6,200.0,nan,obc,Nashik,Uttar Pradesh,IIT Bombay,B.Sc,Mechanical,2021.0,,4.2,95.0,90000.0,yes,Yes
+7,Student_7,200.0,female,NT,mumbai,Gujarat,SPPU,,Mechanical,2020.0,2.0,7.9,95.0,,,No
+8,Student_8,-3.0,M,OBC,Kolhapur,Uttar Pradesh,Savitribai Phule Pune University,MBA,,1890.0,4.0,6.8,75.0,120000.0,No,nan
+9,Student_9,-3.0,M,OPEN,Nagpur,Karnataka,,B.Tech ,Mechanical,2019.0,5.0,7.9,85.0,65000.0,nan,No
+10,Student_10,200.0,Female,ST,mumbai,Maharashtra,IIT Bombay,B.Tech,Computer,1890.0,5.0,9.6,95.0,-5000.0,,Yes
+11,Student_11,,F,NT,Nagpur,UP,SPPU,Btech,IT,1890.0,2.0,10.8,95.0,120000.0,Yes,nan
+12,Student_12,21.0,nan,,Nashik,maharashtra,Government Polytechnic Pune,B.Sc,Computer,2019.0,,-1.0,110.0,-5000.0,no,Yes
+13,Student_13,17.0,M,NT,Pune,Karnataka,IIT Bombay,B.Tech ,AI&DS,2018.0,4.0,9.6,95.0,-5000.0,no,nan
+14,Student_14,200.0,Female,ST,Nagpur,UP,IIT Bombay,Btech,Electronics,2018.0,1.0,6.8,110.0,45000.0,nan,N
+15,Student_15,17.0,,ST,,Kerala,Mumbai University,MBA,AIDS,1890.0,3.0,-1.0,110.0,0.0,no,N
+16,Student_16,200.0,F,,Nashik,Maharashtra,Mumbai University,,Electronics,,3.0,8.5,,45000.0,Yes,No
+17,Student_17,,,OPEN,Kolhapur,UP,Savitribai Phule Pune University,MBA,Computer,2023.0,3.0,4.2,110.0,35000.0,no,
+18,Student_18,20.0,,OPEN,mumbai,UP,,,Civil,2019.0,3.0,5.6,110.0,0.0,Yes,
+19,Student_19,22.0,Male,obc,Solapur,UP,Government Polytechnic Pune,,AI&DS,2023.0,2.0,,-15.0,35000.0,yes,nan
+20,Student_20,-3.0,,NT,Mumbai,Uttar Pradesh,IIT Bombay,,AIDS,2021.0,1.0,,,35000.0,yes,N
+21,Student_21,-3.0,F,ST,mumbai,Maharashtra,Government Polytechnic Pune,B.Tech,,2023.0,,7.9,45.0,-5000.0,yes,Y
+22,Student_22,200.0,M,NT,Pune,Gujarat,Savitribai Phule Pune University,B.Sc,,2021.0,4.0,5.6,75.0,-5000.0,yes,No
+23,Student_23,22.0,,nan,,Gujarat,IIT Bombay,,AIDS,1890.0,3.0,10.8,85.0,-5000.0,Yes,Y
+24,Student_24,17.0,Male,ST,mumbai,Kerala,,Btech,Civil,1890.0,4.0,6.8,110.0,0.0,yes,Yes
+25,Student_25,17.0,F,nan,mumbai,Maharashtra,Government Polytechnic Pune,mba,AIDS,2023.0,1.0,7.9,45.0,,yes,No
+26,Student_26,19.0,nan,ST,Mumbai,Kerala,Mumbai University,,AIDS,2021.0,3.0,6.8,85.0,,yes,N
+27,Student_27,-3.0,nan,SC,Kolhapur,Karnataka,IIT Bombay,mba,,,4.0,6.8,65.0,0.0,no,nan
+28,Student_28,,,OBC,Solapur,,Savitribai Phule Pune University,BSc,AI&DS,2019.0,4.0,-1.0,110.0,65000.0,nan,No
+29,Student_29,21.0,Female,obc,Mumbai,UP,Government Polytechnic Pune,B.Tech ,,1890.0,5.0,,,120000.0,yes,nan
+30,Student_30,200.0,F,,,Gujarat,Government Polytechnic Pune,BSc,Mechanical,1890.0,2.0,,85.0,45000.0,,Y
+31,Student_31,20.0,Female,obc,Nashik,,Mumbai University,MBA,Mechanical,2020.0,5.0,10.8,-15.0,-5000.0,nan,
+32,Student_32,20.0,nan,SC,PUNE,Kerala,IIT Bombay,BSc,AIDS,,1.0,6.8,-15.0,-5000.0,Yes,N
+33,Student_33,-3.0,Male,NT,Mumbai,maharashtra,Government Polytechnic Pune,B.Sc,AI&DS,2023.0,3.0,,-15.0,45000.0,yes,No
+34,Student_34,20.0,nan,OBC,,Kerala,IIT Bombay,MBA,,,5.0,4.2,75.0,65000.0,nan,No
+35,Student_35,17.0,nan,open,,maharashtra,Mumbai University,B.Tech,,2022.0,3.0,10.8,,65000.0,,
+36,Student_36,18.0,,nan,Kolhapur,Kerala,IIT Bombay,BSc,IT,2019.0,4.0,5.6,65.0,0.0,No,Y
+37,Student_37,17.0,,nan,Kolhapur,UP,SPPU,,Mechanical,2021.0,2.0,6.8,-15.0,,No,nan
+38,Student_38,17.0,Male,open,,maharashtra,SPPU,mba,Computer,2021.0,3.0,8.5,,-5000.0,no,N
+39,Student_39,,F,nan,Mumbai,Uttar Pradesh,SPPU,B.Sc,,2022.0,,4.2,,120000.0,yes,N
+40,Student_40,200.0,,SC,Solapur,UP,Mumbai University,B.Sc,Mechanical,2021.0,1.0,7.9,95.0,-5000.0,yes,Yes
+41,Student_41,200.0,female,ST,Kolhapur,Kerala,SPPU,B.Tech,Electronics,2021.0,4.0,,45.0,-5000.0,Yes,nan
+42,Student_42,20.0,M,NT,PUNE,,IIT Bombay,MBA,Mechanical,2019.0,2.0,7.9,110.0,,Yes,No
+43,Student_43,17.0,female,,Mumbai,,IIT Bombay,,Electronics,2022.0,5.0,8.5,65.0,65000.0,no,Y
+44,Student_44,200.0,M,NT,Nashik,Maharashtra,IIT Bombay,MBA,Civil,1890.0,5.0,10.8,75.0,45000.0,No,
+45,Student_45,200.0,Male,obc,PUNE,Maharashtra,SPPU,Btech,AIDS,2023.0,1.0,-1.0,55.0,120000.0,no,No
+46,Student_46,200.0,M,open,Pune,Maharashtra,Government Polytechnic Pune,Btech,Civil,2022.0,2.0,7.9,55.0,0.0,yes,Yes
+47,Student_47,17.0,,NT,Nashik,UP,IIT Bombay,BSc,Computer,2023.0,,9.6,-15.0,,nan,No
+48,Student_48,22.0,nan,NT,mumbai,UP,SPPU,BSc,Computer,2018.0,5.0,-1.0,,35000.0,no,Y
+49,Student_49,21.0,,NT,Pune,UP,IIT Bombay,BSc,Computer,,,9.6,45.0,,No,nan
+50,Student_50,20.0,Male,NT,Nashik,Maharashtra,Savitribai Phule Pune University,,IT,2022.0,3.0,10.8,75.0,-5000.0,,Yes
+51,Student_51,18.0,female,ST,Mumbai,Gujarat,,B.Sc,Mechanical,2021.0,5.0,10.8,55.0,35000.0,,Yes
+52,Student_52,20.0,female,open,Solapur,Gujarat,Government Polytechnic Pune,BSc,Civil,,4.0,9.6,65.0,35000.0,no,
+53,Student_53,18.0,Male,obc,PUNE,UP,IIT Bombay,B.Sc,AIDS,2018.0,4.0,6.8,45.0,90000.0,no,N
+54,Student_54,20.0,M,obc,Nashik,maharashtra,Mumbai University,,IT,2022.0,1.0,10.8,45.0,0.0,no,No
+55,Student_55,21.0,Female,nan,,maharashtra,Government Polytechnic Pune,B.Sc,AIDS,,5.0,4.2,85.0,,nan,nan
+56,Student_56,20.0,nan,ST,Kolhapur,UP,Mumbai University,B.Tech ,AI&DS,2022.0,2.0,-1.0,75.0,45000.0,,Y
+57,Student_57,18.0,M,obc,Nashik,Uttar Pradesh,Mumbai University,MBA,Civil,2018.0,5.0,6.8,-15.0,45000.0,nan,nan
+58,Student_58,22.0,,,Nagpur,Uttar Pradesh,,B.Tech,,2021.0,4.0,4.2,110.0,65000.0,No,N
+59,Student_59,18.0,F,,Kolhapur,,Mumbai University,MBA,IT,2022.0,1.0,,110.0,35000.0,yes,
+60,Student_60,19.0,Male,OBC,Nagpur,,,mba,Electronics,2020.0,2.0,7.9,,-5000.0,Yes,No
+61,Student_61,20.0,,NT,Kolhapur,UP,Savitribai Phule Pune University,MBA,Civil,2018.0,5.0,8.5,,,Yes,Yes
+62,Student_62,19.0,Female,SC,Solapur,Maharashtra,IIT Bombay,B.Sc,Electronics,2020.0,4.0,7.9,75.0,120000.0,no,Y
+63,Student_63,19.0,Male,SC,Mumbai,Karnataka,Savitribai Phule Pune University,BSc,Mechanical,1890.0,5.0,9.6,110.0,120000.0,nan,
+64,Student_64,22.0,female,OPEN,Nashik,Uttar Pradesh,Mumbai University,B.Sc,,2023.0,3.0,6.8,65.0,,nan,
+65,Student_65,200.0,female,OBC,Pune,UP,Government Polytechnic Pune,mba,Electronics,2021.0,5.0,4.2,55.0,45000.0,yes,
+66,Student_66,20.0,Male,NT,PUNE,UP,SPPU,BSc,Civil,2020.0,5.0,8.5,45.0,65000.0,nan,Y
+67,Student_67,17.0,female,open,Pune,Maharashtra,SPPU,B.Tech ,,1890.0,5.0,-1.0,,65000.0,,N
+68,Student_68,20.0,nan,OPEN,mumbai,Karnataka,Government Polytechnic Pune,Btech,AI&DS,,1.0,-1.0,65.0,-5000.0,,
+69,Student_69,21.0,Male,open,Pune,,,B.Tech,Electronics,2023.0,2.0,,110.0,0.0,nan,N
+70,Student_70,22.0,,NT,Nashik,UP,SPPU,,Electronics,2019.0,4.0,4.2,85.0,,Yes,N
+71,Student_71,20.0,M,OBC,mumbai,Uttar Pradesh,Government Polytechnic Pune,Btech,IT,2020.0,3.0,6.8,110.0,45000.0,yes,
+72,Student_72,17.0,F,OBC,Nashik,maharashtra,IIT Bombay,B.Tech ,IT,2021.0,1.0,6.8,65.0,90000.0,no,No
+73,Student_73,21.0,Female,SC,PUNE,Kerala,IIT Bombay,B.Tech ,Computer,2023.0,2.0,10.8,65.0,45000.0,no,Y
+74,Student_74,-3.0,M,ST,mumbai,Uttar Pradesh,Savitribai Phule Pune University,BSc,Computer,2020.0,,7.9,110.0,-5000.0,No,Y
+75,Student_75,,female,open,,Maharashtra,IIT Bombay,B.Sc,Mechanical,2021.0,1.0,,110.0,,yes,nan
+76,Student_76,200.0,F,OPEN,Kolhapur,UP,Government Polytechnic Pune,B.Tech,Electronics,2023.0,2.0,4.2,45.0,120000.0,nan,N
+77,Student_77,19.0,M,open,Nagpur,UP,,MBA,Computer,2018.0,1.0,10.8,-15.0,-5000.0,nan,Y
+78,Student_78,200.0,Male,ST,Nashik,Kerala,Savitribai Phule Pune University,B.Sc,AIDS,,3.0,-1.0,55.0,-5000.0,nan,N
+79,Student_79,20.0,Female,nan,Kolhapur,UP,Savitribai Phule Pune University,B.Tech ,Civil,2022.0,,5.6,85.0,90000.0,No,Y
+80,Student_80,-3.0,Male,open,Pune,Gujarat,SPPU,mba,AI&DS,2021.0,5.0,,110.0,-5000.0,No,No
+81,Student_81,,,obc,Kolhapur,maharashtra,,mba,Electronics,2023.0,,-1.0,65.0,,No,Y
+82,Student_82,,nan,ST,Solapur,maharashtra,,B.Sc,Electronics,2023.0,2.0,7.9,-15.0,120000.0,nan,N
+83,Student_83,22.0,Male,SC,Nagpur,UP,,,AI&DS,1890.0,3.0,4.2,85.0,65000.0,yes,Y
+84,Student_84,,M,OPEN,Solapur,Maharashtra,Savitribai Phule Pune University,Btech,,2022.0,2.0,9.6,55.0,45000.0,yes,N
+85,Student_85,22.0,F,OPEN,mumbai,maharashtra,Savitribai Phule Pune University,Btech,Mechanical,1890.0,4.0,8.5,,90000.0,no,Yes
+86,Student_86,200.0,Female,OPEN,Kolhapur,maharashtra,Mumbai University,B.Tech,AIDS,2018.0,5.0,9.6,85.0,90000.0,no,No
+87,Student_87,18.0,nan,NT,Nashik,,Savitribai Phule Pune University,B.Sc,IT,2023.0,,7.9,,90000.0,Yes,Yes
+88,Student_88,22.0,M,OBC,mumbai,Gujarat,IIT Bombay,MBA,IT,2018.0,5.0,10.8,45.0,45000.0,,nan
+89,Student_89,21.0,nan,ST,Pune,Uttar Pradesh,Savitribai Phule Pune University,B.Tech ,Electronics,2020.0,2.0,10.8,45.0,65000.0,nan,nan
+90,Student_90,21.0,Male,obc,Kolhapur,Maharashtra,IIT Bombay,B.Tech ,Electronics,2023.0,4.0,6.8,95.0,0.0,no,
+91,Student_91,17.0,Female,OBC,PUNE,Uttar Pradesh,,Btech,Mechanical,2023.0,,4.2,55.0,35000.0,nan,N
+92,Student_92,,,nan,,Karnataka,Government Polytechnic Pune,B.Sc,IT,1890.0,2.0,5.6,110.0,35000.0,no,Yes
+93,Student_93,19.0,nan,OBC,PUNE,UP,IIT Bombay,B.Tech,AI&DS,2020.0,1.0,5.6,45.0,65000.0,Yes,nan
+94,Student_94,,female,ST,Nagpur,maharashtra,Mumbai University,B.Sc,Civil,2019.0,2.0,4.2,75.0,45000.0,Yes,nan
+95,Student_95,-3.0,,OBC,mumbai,Kerala,,BSc,IT,2021.0,2.0,-1.0,55.0,120000.0,No,Y
+96,Student_96,19.0,Female,NT,Kolhapur,Kerala,SPPU,BSc,Electronics,2019.0,,8.5,110.0,-5000.0,,
+97,Student_97,21.0,,,Solapur,Gujarat,,BSc,Computer,2019.0,,9.6,85.0,45000.0,,
+98,Student_98,18.0,F,ST,Mumbai,Maharashtra,,B.Sc,IT,2023.0,5.0,7.9,,90000.0,Yes,
+99,Student_99,,Male,ST,Kolhapur,maharashtra,Government Polytechnic Pune,Btech,Computer,2023.0,5.0,7.9,65.0,-5000.0,No,nan
+100,Student_100,18.0,M,OPEN,Nagpur,maharashtra,SPPU,Btech,AIDS,2022.0,3.0,4.2,65.0,120000.0,no,
+101,Student_101,22.0,M,nan,Pune,Maharashtra,,MBA,Civil,2019.0,5.0,9.6,-15.0,120000.0,nan,
+102,Student_102,18.0,,nan,mumbai,Karnataka,SPPU,MBA,Mechanical,2022.0,4.0,7.9,45.0,90000.0,yes,No
+103,Student_103,,,nan,PUNE,Uttar Pradesh,Mumbai University,B.Tech ,AIDS,1890.0,3.0,6.8,55.0,,yes,Yes
+104,Student_104,-3.0,nan,open,Solapur,maharashtra,SPPU,MBA,Mechanical,2018.0,3.0,10.8,,-5000.0,no,Yes
+105,Student_105,,F,obc,PUNE,Gujarat,Savitribai Phule Pune University,,AI&DS,2023.0,1.0,,95.0,90000.0,Yes,N
+106,Student_106,22.0,,obc,Solapur,maharashtra,IIT Bombay,MBA,IT,2018.0,2.0,8.5,85.0,65000.0,nan,No
+107,Student_107,200.0,nan,OBC,mumbai,,Savitribai Phule Pune University,B.Tech,IT,2022.0,,-1.0,65.0,120000.0,,No
+108,Student_108,22.0,Female,OBC,Nagpur,Karnataka,IIT Bombay,mba,Electronics,2020.0,3.0,7.9,85.0,65000.0,,N
+109,Student_109,21.0,nan,SC,Pune,UP,Savitribai Phule Pune University,BSc,AI&DS,2019.0,,-1.0,95.0,0.0,nan,
+110,Student_110,,female,NT,Kolhapur,maharashtra,Government Polytechnic Pune,Btech,AI&DS,1890.0,,9.6,110.0,65000.0,nan,N
+111,Student_111,-3.0,F,open,Solapur,Uttar Pradesh,,BSc,Computer,2022.0,3.0,8.5,55.0,45000.0,no,nan
+112,Student_112,18.0,Male,NT,Kolhapur,,Government Polytechnic Pune,,Computer,2023.0,5.0,10.8,45.0,35000.0,nan,nan
+113,Student_113,22.0,female,nan,Pune,Gujarat,,BSc,AI&DS,2022.0,5.0,8.5,45.0,45000.0,no,nan
+114,Student_114,22.0,,obc,Nagpur,UP,,B.Sc,,,1.0,10.8,110.0,90000.0,no,Yes
+115,Student_115,-3.0,nan,OBC,Nagpur,maharashtra,Mumbai University,B.Tech,Civil,2021.0,4.0,6.8,85.0,45000.0,no,nan
+116,Student_116,20.0,Male,ST,,UP,SPPU,B.Tech,Mechanical,2021.0,5.0,-1.0,45.0,65000.0,no,nan
+117,Student_117,200.0,,OBC,PUNE,Gujarat,Mumbai University,MBA,AI&DS,2019.0,2.0,10.8,95.0,0.0,Yes,nan
+118,Student_118,200.0,female,nan,,maharashtra,Government Polytechnic Pune,BSc,Mechanical,,2.0,-1.0,95.0,120000.0,Yes,nan
+119,Student_119,21.0,nan,OBC,Pune,maharashtra,IIT Bombay,BSc,,2021.0,1.0,7.9,,45000.0,,
+120,Student_120,200.0,,obc,Nagpur,Karnataka,Savitribai Phule Pune University,B.Tech,Civil,2021.0,2.0,-1.0,-15.0,0.0,nan,Yes
+121,Student_121,22.0,F,SC,mumbai,UP,IIT Bombay,,Computer,2018.0,5.0,9.6,95.0,35000.0,nan,
+122,Student_122,,nan,OPEN,Nagpur,maharashtra,SPPU,mba,Electronics,2021.0,1.0,-1.0,75.0,35000.0,no,nan
+123,Student_123,19.0,female,NT,Nagpur,Karnataka,IIT Bombay,,,2023.0,1.0,9.6,55.0,0.0,yes,Y
+124,Student_124,17.0,F,OBC,Nashik,Kerala,Mumbai University,MBA,Mechanical,1890.0,3.0,5.6,85.0,45000.0,,
+125,Student_125,22.0,nan,SC,,Karnataka,IIT Bombay,,IT,2023.0,4.0,6.8,75.0,-5000.0,no,Yes
+126,Student_126,20.0,,OPEN,Nashik,Gujarat,IIT Bombay,B.Tech,Mechanical,2019.0,2.0,10.8,75.0,0.0,,Y
+127,Student_127,17.0,Male,ST,Pune,Uttar Pradesh,SPPU,MBA,AIDS,2021.0,1.0,-1.0,85.0,,No,Y
+128,Student_128,22.0,Male,ST,Nashik,Kerala,Savitribai Phule Pune University,MBA,Mechanical,2021.0,,-1.0,65.0,45000.0,nan,nan
+129,Student_129,200.0,,,PUNE,Gujarat,,B.Tech,AIDS,2023.0,3.0,7.9,,90000.0,,Yes
+130,Student_130,18.0,M,OPEN,mumbai,Kerala,SPPU,B.Sc,,2020.0,1.0,9.6,95.0,120000.0,nan,No
+131,Student_131,-3.0,,open,mumbai,Kerala,Mumbai University,mba,Computer,2020.0,4.0,5.6,45.0,,Yes,Y
+132,Student_132,21.0,,nan,,Uttar Pradesh,Government Polytechnic Pune,MBA,AIDS,2019.0,4.0,6.8,45.0,,Yes,nan
+133,Student_133,17.0,F,OPEN,PUNE,Gujarat,Savitribai Phule Pune University,B.Tech ,Mechanical,2019.0,2.0,-1.0,95.0,90000.0,no,
+134,Student_134,19.0,M,NT,Mumbai,Kerala,Savitribai Phule Pune University,BSc,AIDS,2023.0,2.0,7.9,95.0,-5000.0,yes,Yes
+135,Student_135,17.0,M,OBC,mumbai,Kerala,Mumbai University,MBA,Electronics,1890.0,1.0,6.8,95.0,45000.0,Yes,No
+136,Student_136,200.0,female,,Mumbai,UP,Mumbai University,mba,Computer,1890.0,,10.8,75.0,65000.0,No,Y
+137,Student_137,,Female,ST,Pune,Uttar Pradesh,Mumbai University,BSc,Mechanical,1890.0,,5.6,75.0,-5000.0,,Yes
+138,Student_138,19.0,nan,obc,Kolhapur,Karnataka,IIT Bombay,mba,,2021.0,4.0,-1.0,95.0,45000.0,yes,N
+139,Student_139,22.0,female,ST,PUNE,maharashtra,Mumbai University,B.Tech,Computer,1890.0,,8.5,85.0,90000.0,,nan
+140,Student_140,18.0,nan,nan,Solapur,Gujarat,Savitribai Phule Pune University,B.Sc,Civil,2020.0,3.0,10.8,85.0,65000.0,no,
+141,Student_141,17.0,Female,OPEN,Kolhapur,Karnataka,SPPU,B.Sc,Civil,2018.0,3.0,,65.0,45000.0,,Y
+142,Student_142,17.0,Male,NT,Nagpur,Uttar Pradesh,Government Polytechnic Pune,Btech,,2018.0,4.0,8.5,55.0,0.0,yes,Yes
+143,Student_143,18.0,M,open,Nagpur,Uttar Pradesh,Savitribai Phule Pune University,Btech,Mechanical,2018.0,1.0,5.6,65.0,,nan,nan
+144,Student_144,18.0,nan,NT,Mumbai,Karnataka,SPPU,B.Sc,IT,2018.0,3.0,4.2,65.0,0.0,No,Yes
+145,Student_145,22.0,Male,,mumbai,maharashtra,SPPU,MBA,,2018.0,,4.2,85.0,65000.0,yes,Yes
+146,Student_146,20.0,Male,SC,Nagpur,UP,Mumbai University,,Electronics,2022.0,3.0,5.6,,-5000.0,,Y
+147,Student_147,19.0,M,OPEN,Nagpur,,Government Polytechnic Pune,BSc,IT,2020.0,5.0,,45.0,35000.0,,No
+148,Student_148,17.0,Male,OBC,,UP,SPPU,B.Tech ,,1890.0,3.0,-1.0,45.0,35000.0,No,nan
+149,Student_149,21.0,female,open,Mumbai,,Mumbai University,B.Tech ,AIDS,2019.0,2.0,4.2,95.0,0.0,No,Y
+150,Student_150,-3.0,F,,Solapur,Karnataka,Mumbai University,mba,Computer,2019.0,2.0,,,65000.0,Yes,N
+151,Student_151,200.0,M,obc,Solapur,,Mumbai University,B.Tech,,2023.0,5.0,7.9,110.0,65000.0,,
+152,Student_152,18.0,M,OPEN,Pune,UP,IIT Bombay,,Mechanical,,,4.2,85.0,35000.0,No,Yes
+153,Student_153,21.0,female,SC,Nagpur,Uttar Pradesh,IIT Bombay,Btech,,2021.0,2.0,10.8,65.0,45000.0,,nan
+154,Student_154,20.0,,OPEN,Kolhapur,,,,AI&DS,2021.0,1.0,6.8,65.0,120000.0,nan,nan
+155,Student_155,,female,,Nashik,maharashtra,Government Polytechnic Pune,MBA,,2018.0,2.0,10.8,55.0,45000.0,yes,N
+156,Student_156,200.0,,SC,Pune,UP,Mumbai University,,Computer,2022.0,3.0,-1.0,110.0,90000.0,yes,Yes
+157,Student_157,18.0,Female,ST,Pune,Kerala,Mumbai University,B.Sc,Electronics,2023.0,2.0,6.8,-15.0,90000.0,yes,No
+158,Student_158,17.0,F,nan,Nagpur,,Savitribai Phule Pune University,B.Tech ,AI&DS,2019.0,2.0,-1.0,65.0,-5000.0,Yes,
+159,Student_159,19.0,nan,nan,Mumbai,Uttar Pradesh,SPPU,B.Tech,Electronics,2019.0,2.0,-1.0,-15.0,65000.0,No,Yes
+160,Student_160,200.0,Male,ST,Nashik,Maharashtra,SPPU,mba,Electronics,2019.0,5.0,,110.0,65000.0,,nan
+161,Student_161,17.0,Female,,Nagpur,UP,,BSc,Mechanical,2022.0,4.0,6.8,85.0,90000.0,Yes,
+162,Student_162,17.0,Female,nan,Pune,,IIT Bombay,Btech,Computer,2019.0,,9.6,95.0,,,Yes
+163,Student_163,-3.0,nan,ST,,Karnataka,SPPU,B.Tech,AI&DS,2018.0,3.0,8.5,55.0,120000.0,No,Y
+164,Student_164,19.0,nan,SC,,Uttar Pradesh,IIT Bombay,B.Tech ,Mechanical,2018.0,4.0,10.8,,120000.0,no,
+165,Student_165,17.0,female,OPEN,,,SPPU,mba,IT,,,9.6,95.0,35000.0,,Y
+166,Student_166,22.0,female,open,Solapur,Gujarat,Mumbai University,B.Sc,AI&DS,2022.0,5.0,5.6,65.0,-5000.0,,N
+167,Student_167,22.0,female,OPEN,Nagpur,Maharashtra,SPPU,Btech,Electronics,,2.0,4.2,110.0,120000.0,Yes,nan
+168,Student_168,17.0,F,ST,Mumbai,Kerala,Mumbai University,B.Tech,Electronics,,5.0,10.8,-15.0,0.0,Yes,Yes
+169,Student_169,17.0,Male,OBC,,UP,,,AIDS,2020.0,4.0,8.5,65.0,120000.0,No,Y
+170,Student_170,-3.0,Male,NT,Pune,UP,SPPU,mba,AIDS,2019.0,4.0,4.2,95.0,-5000.0,yes,
+171,Student_171,21.0,F,obc,Kolhapur,UP,Government Polytechnic Pune,B.Tech,Mechanical,2022.0,4.0,10.8,65.0,45000.0,,Yes
+172,Student_172,22.0,female,ST,PUNE,Karnataka,Mumbai University,B.Sc,,2018.0,5.0,9.6,110.0,45000.0,No,Y
+173,Student_173,18.0,Female,OBC,Nagpur,Gujarat,SPPU,,AI&DS,2019.0,4.0,6.8,65.0,,no,
+174,Student_174,21.0,Female,OPEN,Nashik,Karnataka,,B.Tech,Mechanical,1890.0,3.0,-1.0,-15.0,,Yes,nan
+175,Student_175,17.0,M,open,Pune,Kerala,Mumbai University,,Electronics,2018.0,2.0,8.5,110.0,,,nan
+176,Student_176,200.0,Female,NT,Nagpur,Kerala,,mba,Civil,1890.0,3.0,9.6,75.0,45000.0,No,N
+177,Student_177,19.0,M,OBC,,Maharashtra,Government Polytechnic Pune,B.Tech,AIDS,,5.0,4.2,,90000.0,nan,
+178,Student_178,17.0,,SC,Nashik,Maharashtra,Government Polytechnic Pune,B.Tech,,2018.0,4.0,9.6,75.0,0.0,,N
+179,Student_179,20.0,M,ST,,Kerala,Government Polytechnic Pune,MBA,Computer,2022.0,5.0,8.5,-15.0,35000.0,no,N
+180,Student_180,-3.0,M,nan,Nashik,,Mumbai University,B.Sc,Electronics,2020.0,3.0,8.5,65.0,-5000.0,Yes,No
+181,Student_181,20.0,female,,Kolhapur,,IIT Bombay,MBA,Civil,2020.0,3.0,-1.0,45.0,,No,Yes
+182,Student_182,200.0,F,open,PUNE,maharashtra,Savitribai Phule Pune University,Btech,,2021.0,5.0,6.8,45.0,120000.0,yes,nan
+183,Student_183,18.0,female,,,Uttar Pradesh,,B.Tech,IT,1890.0,4.0,8.5,45.0,65000.0,nan,Y
+184,Student_184,17.0,,NT,Nashik,Uttar Pradesh,Mumbai University,BSc,Civil,2019.0,5.0,-1.0,75.0,120000.0,nan,Y
+185,Student_185,18.0,female,OPEN,Mumbai,Uttar Pradesh,SPPU,B.Sc,AIDS,2021.0,,10.8,-15.0,45000.0,no,
+186,Student_186,21.0,Female,OBC,Solapur,Maharashtra,,B.Tech,AIDS,,,-1.0,95.0,120000.0,no,nan
+187,Student_187,,female,ST,,Gujarat,Government Polytechnic Pune,B.Tech ,Computer,2020.0,5.0,10.8,95.0,90000.0,Yes,No
+188,Student_188,18.0,nan,nan,Kolhapur,Karnataka,Government Polytechnic Pune,B.Sc,Mechanical,2022.0,5.0,5.6,110.0,-5000.0,No,Y
+189,Student_189,17.0,Male,obc,Solapur,Maharashtra,Mumbai University,mba,IT,2018.0,1.0,7.9,75.0,0.0,nan,nan
+190,Student_190,18.0,,OPEN,mumbai,Maharashtra,Mumbai University,B.Tech ,IT,2021.0,1.0,6.8,,65000.0,nan,
+191,Student_191,17.0,Female,SC,Kolhapur,UP,Government Polytechnic Pune,Btech,Computer,2018.0,3.0,-1.0,95.0,,No,Y
+192,Student_192,18.0,Female,open,Nashik,Karnataka,,B.Tech,Civil,2023.0,3.0,,75.0,0.0,Yes,N
+193,Student_193,-3.0,M,NT,Nagpur,UP,Government Polytechnic Pune,,IT,,4.0,8.5,,35000.0,Yes,Y
+194,Student_194,21.0,F,NT,Solapur,Gujarat,,mba,Mechanical,2020.0,,9.6,45.0,45000.0,no,No
+195,Student_195,18.0,Female,,Kolhapur,Uttar Pradesh,IIT Bombay,BSc,Civil,2022.0,1.0,4.2,45.0,120000.0,No,N
+196,Student_196,,nan,NT,mumbai,UP,,Btech,AI&DS,2023.0,1.0,4.2,45.0,-5000.0,,Yes
+197,Student_197,-3.0,Male,OBC,Pune,Gujarat,IIT Bombay,MBA,Electronics,2023.0,3.0,-1.0,45.0,-5000.0,no,N
+198,Student_198,22.0,Female,SC,,UP,IIT Bombay,Btech,,2023.0,,-1.0,110.0,0.0,nan,Yes
+199,Student_199,19.0,M,,mumbai,UP,,mba,,2022.0,5.0,5.6,-15.0,45000.0,nan,No
+200,Student_200,21.0,F,nan,Nashik,Gujarat,Savitribai Phule Pune University,mba,Mechanical,2020.0,2.0,4.2,85.0,45000.0,nan,Yes
+201,Student_201,200.0,Male,obc,mumbai,Kerala,SPPU,BSc,Computer,2019.0,,8.5,110.0,120000.0,no,Y
+202,Student_202,21.0,Male,open,PUNE,Karnataka,Mumbai University,B.Tech,Mechanical,2020.0,2.0,,,120000.0,yes,Y
+203,Student_203,18.0,,ST,Pune,Karnataka,Mumbai University,MBA,Computer,2018.0,1.0,6.8,-15.0,-5000.0,Yes,Yes
+204,Student_204,19.0,F,obc,Nashik,Gujarat,Government Polytechnic Pune,mba,AIDS,1890.0,2.0,8.5,85.0,120000.0,Yes,Yes
+205,Student_205,-3.0,Female,OPEN,Kolhapur,Uttar Pradesh,SPPU,BSc,Civil,2022.0,2.0,-1.0,,90000.0,No,Yes
+206,Student_206,22.0,Male,obc,Nagpur,UP,Government Polytechnic Pune,,IT,2019.0,1.0,8.5,75.0,35000.0,No,No
+207,Student_207,19.0,Female,OPEN,Pune,Maharashtra,Government Polytechnic Pune,BSc,Computer,2020.0,5.0,6.8,,45000.0,no,Y
+208,Student_208,,Male,obc,Nagpur,,SPPU,B.Tech,AIDS,2022.0,2.0,9.6,95.0,35000.0,no,No
+209,Student_209,19.0,Male,open,PUNE,Kerala,Savitribai Phule Pune University,,AI&DS,2021.0,3.0,6.8,55.0,90000.0,,nan
+210,Student_210,22.0,M,OBC,Mumbai,maharashtra,SPPU,mba,Civil,2021.0,5.0,9.6,,120000.0,No,No
+211,Student_211,200.0,nan,OBC,Kolhapur,Uttar Pradesh,Mumbai University,BSc,IT,2018.0,5.0,4.2,95.0,45000.0,Yes,Yes
+212,Student_212,200.0,M,NT,Mumbai,maharashtra,SPPU,B.Tech,,2021.0,1.0,4.2,55.0,,nan,Y
+213,Student_213,22.0,M,open,Solapur,,IIT Bombay,B.Tech,Civil,,1.0,5.6,95.0,45000.0,no,No
+214,Student_214,22.0,female,open,mumbai,Gujarat,SPPU,BSc,Electronics,2021.0,2.0,8.5,85.0,,Yes,Yes
+215,Student_215,,female,OPEN,Solapur,UP,IIT Bombay,Btech,Civil,2023.0,1.0,-1.0,95.0,,,Y
+216,Student_216,17.0,F,nan,Mumbai,Maharashtra,IIT Bombay,B.Sc,AIDS,2018.0,3.0,9.6,,90000.0,,Y
+217,Student_217,,female,open,Nashik,UP,,,Civil,2023.0,1.0,10.8,45.0,0.0,nan,nan
+218,Student_218,21.0,,nan,Nashik,Maharashtra,Mumbai University,BSc,Civil,1890.0,1.0,7.9,45.0,90000.0,no,No
+219,Student_219,,M,ST,Pune,,IIT Bombay,,IT,2023.0,1.0,,75.0,-5000.0,yes,N
+220,Student_220,19.0,Male,OBC,PUNE,Kerala,Mumbai University,Btech,Mechanical,2020.0,4.0,,45.0,65000.0,no,N
+221,Student_221,,F,obc,Nashik,,Savitribai Phule Pune University,Btech,IT,2023.0,,-1.0,-15.0,45000.0,nan,Y
+222,Student_222,-3.0,Female,,Solapur,Uttar Pradesh,Mumbai University,Btech,Civil,2023.0,3.0,4.2,,,,No
+223,Student_223,200.0,Male,,Mumbai,Kerala,Savitribai Phule Pune University,B.Tech,,,,10.8,,35000.0,nan,Y
+224,Student_224,17.0,Female,,Pune,Kerala,Savitribai Phule Pune University,Btech,IT,2020.0,,-1.0,110.0,-5000.0,Yes,No
+225,Student_225,22.0,nan,nan,Nagpur,Gujarat,IIT Bombay,mba,,2019.0,,6.8,95.0,0.0,Yes,nan
+226,Student_226,-3.0,,nan,Nashik,maharashtra,Mumbai University,MBA,Electronics,2019.0,,,75.0,,nan,Y
+227,Student_227,200.0,Female,OBC,Nagpur,Karnataka,,B.Tech,Electronics,1890.0,,8.5,65.0,120000.0,no,Yes
+228,Student_228,200.0,,OBC,mumbai,Gujarat,Mumbai University,B.Sc,IT,1890.0,1.0,5.6,95.0,120000.0,,Yes
+229,Student_229,,Female,OPEN,mumbai,,Savitribai Phule Pune University,BSc,Civil,2019.0,3.0,,110.0,,nan,
+230,Student_230,19.0,female,OBC,mumbai,UP,,Btech,AIDS,2019.0,4.0,7.9,95.0,120000.0,,nan
+231,Student_231,22.0,nan,obc,Pune,Maharashtra,SPPU,B.Tech ,IT,,3.0,-1.0,110.0,45000.0,,nan
+232,Student_232,,Male,,mumbai,Gujarat,SPPU,,AIDS,2022.0,3.0,4.2,55.0,35000.0,no,
+233,Student_233,18.0,female,OPEN,Kolhapur,UP,,B.Tech,Electronics,1890.0,4.0,4.2,-15.0,65000.0,no,Yes
+234,Student_234,20.0,F,obc,,UP,Government Polytechnic Pune,Btech,,2023.0,2.0,8.5,85.0,-5000.0,no,No
+235,Student_235,21.0,F,OBC,PUNE,maharashtra,,MBA,Electronics,2018.0,1.0,9.6,85.0,-5000.0,No,nan
+236,Student_236,17.0,Female,OBC,PUNE,Kerala,IIT Bombay,B.Tech ,AIDS,2019.0,2.0,-1.0,65.0,,yes,nan
+237,Student_237,20.0,M,OPEN,,Maharashtra,Mumbai University,,,2019.0,2.0,8.5,95.0,45000.0,no,nan
+238,Student_238,22.0,F,OPEN,mumbai,Kerala,,,IT,2023.0,4.0,-1.0,110.0,35000.0,yes,No
+239,Student_239,,Female,ST,PUNE,Karnataka,Savitribai Phule Pune University,B.Tech ,Mechanical,,1.0,6.8,110.0,-5000.0,Yes,Yes
+240,Student_240,21.0,F,NT,PUNE,Kerala,Mumbai University,Btech,Civil,1890.0,,7.9,55.0,45000.0,No,
+241,Student_241,17.0,nan,,Nashik,UP,Savitribai Phule Pune University,B.Sc,,2019.0,1.0,10.8,75.0,-5000.0,yes,N
+242,Student_242,21.0,,,PUNE,Kerala,SPPU,B.Tech ,Computer,2023.0,4.0,7.9,65.0,0.0,No,nan
+243,Student_243,18.0,Male,,Pune,maharashtra,IIT Bombay,B.Tech ,Computer,2023.0,3.0,7.9,95.0,90000.0,,nan
+244,Student_244,22.0,M,OBC,PUNE,Kerala,Mumbai University,MBA,,2021.0,3.0,9.6,45.0,90000.0,No,Y
+245,Student_245,19.0,F,OPEN,Mumbai,UP,IIT Bombay,mba,AI&DS,2022.0,,,65.0,90000.0,,
+246,Student_246,21.0,M,ST,Pune,Karnataka,,B.Sc,Mechanical,,5.0,9.6,110.0,65000.0,No,Y
+247,Student_247,-3.0,F,open,Pune,maharashtra,IIT Bombay,B.Tech ,Mechanical,2020.0,2.0,8.5,75.0,120000.0,No,
+248,Student_248,200.0,M,,Nagpur,UP,Savitribai Phule Pune University,B.Tech,IT,2022.0,3.0,10.8,45.0,0.0,,Y
+249,Student_249,22.0,Male,nan,mumbai,Karnataka,IIT Bombay,mba,Mechanical,2019.0,4.0,5.6,75.0,90000.0,Yes,
+250,Student_250,200.0,female,nan,Pune,Maharashtra,Savitribai Phule Pune University,mba,Civil,2023.0,5.0,8.5,65.0,-5000.0,no,nan
+251,Student_251,22.0,F,obc,Nagpur,Uttar Pradesh,Savitribai Phule Pune University,Btech,Electronics,2022.0,4.0,9.6,45.0,,Yes,nan
+252,Student_252,20.0,female,OPEN,Nashik,Karnataka,Savitribai Phule Pune University,B.Tech ,Computer,2020.0,,7.9,45.0,-5000.0,,N
+253,Student_253,200.0,Male,nan,Solapur,Uttar Pradesh,,Btech,IT,2023.0,2.0,8.5,,-5000.0,No,Yes
+254,Student_254,,M,open,mumbai,UP,Savitribai Phule Pune University,mba,AI&DS,2018.0,1.0,5.6,45.0,,No,Y
+255,Student_255,19.0,nan,ST,PUNE,Uttar Pradesh,,Btech,IT,2019.0,2.0,,65.0,90000.0,Yes,No
+256,Student_256,20.0,Male,OBC,Kolhapur,Maharashtra,Mumbai University,B.Sc,,2021.0,3.0,8.5,95.0,35000.0,,Y
+257,Student_257,18.0,,OBC,Pune,,,B.Sc,Computer,1890.0,4.0,,110.0,90000.0,Yes,Y
+258,Student_258,18.0,nan,,,Gujarat,Mumbai University,Btech,,1890.0,1.0,,85.0,65000.0,Yes,Yes
+259,Student_259,-3.0,,NT,mumbai,maharashtra,Government Polytechnic Pune,mba,Civil,,,4.2,65.0,,no,
+260,Student_260,21.0,M,NT,mumbai,,Savitribai Phule Pune University,MBA,Civil,2018.0,1.0,10.8,45.0,65000.0,Yes,No
+261,Student_261,19.0,F,nan,Nagpur,,SPPU,BSc,IT,,1.0,10.8,55.0,120000.0,nan,Yes
+262,Student_262,18.0,nan,ST,Solapur,Gujarat,,B.Sc,Civil,2023.0,2.0,6.8,-15.0,120000.0,Yes,Yes
+263,Student_263,200.0,,SC,,Uttar Pradesh,IIT Bombay,Btech,IT,2018.0,5.0,8.5,45.0,90000.0,yes,nan
+264,Student_264,17.0,Male,OPEN,Kolhapur,,SPPU,BSc,Mechanical,1890.0,4.0,9.6,85.0,90000.0,no,Yes
+265,Student_265,-3.0,F,OPEN,Nagpur,,Government Polytechnic Pune,,IT,2021.0,,,85.0,45000.0,yes,
+266,Student_266,-3.0,Male,open,Nagpur,Gujarat,Government Polytechnic Pune,,Electronics,,,9.6,65.0,45000.0,no,Y
+267,Student_267,18.0,Female,OPEN,,Karnataka,Savitribai Phule Pune University,MBA,AIDS,,3.0,-1.0,45.0,120000.0,yes,N
+268,Student_268,19.0,,SC,,Maharashtra,Government Polytechnic Pune,B.Sc,Civil,2018.0,3.0,,110.0,45000.0,No,No
+269,Student_269,20.0,,,Pune,UP,IIT Bombay,Btech,AIDS,2022.0,,5.6,65.0,0.0,yes,
+270,Student_270,17.0,,NT,Nagpur,Uttar Pradesh,Mumbai University,MBA,AIDS,2021.0,3.0,5.6,55.0,0.0,,N
+271,Student_271,18.0,F,open,Nashik,Kerala,Government Polytechnic Pune,BSc,Mechanical,2022.0,2.0,-1.0,110.0,65000.0,Yes,nan
+272,Student_272,18.0,M,,Solapur,Gujarat,Savitribai Phule Pune University,mba,,2020.0,5.0,10.8,65.0,35000.0,nan,nan
+273,Student_273,22.0,nan,nan,Mumbai,maharashtra,IIT Bombay,B.Tech,Computer,2020.0,5.0,-1.0,-15.0,35000.0,yes,
+274,Student_274,22.0,,ST,Nagpur,Maharashtra,SPPU,,AI&DS,1890.0,,9.6,65.0,-5000.0,,Y
+275,Student_275,,Female,SC,Kolhapur,Gujarat,Mumbai University,B.Tech,IT,2019.0,3.0,9.6,75.0,120000.0,nan,
+276,Student_276,17.0,Male,obc,,Kerala,Government Polytechnic Pune,Btech,Electronics,2023.0,3.0,-1.0,65.0,,nan,
+277,Student_277,20.0,M,SC,PUNE,Uttar Pradesh,,MBA,Civil,2021.0,3.0,8.5,85.0,65000.0,no,Y
+278,Student_278,19.0,,OPEN,Kolhapur,Uttar Pradesh,Government Polytechnic Pune,B.Tech ,IT,2020.0,3.0,6.8,65.0,120000.0,No,No
+279,Student_279,21.0,nan,OBC,Nagpur,maharashtra,SPPU,,AI&DS,2020.0,4.0,9.6,45.0,-5000.0,nan,Y
+280,Student_280,19.0,nan,SC,Nagpur,maharashtra,Government Polytechnic Pune,Btech,,2022.0,5.0,5.6,110.0,0.0,yes,nan
+281,Student_281,-3.0,Female,ST,,Kerala,Savitribai Phule Pune University,B.Sc,Civil,2023.0,3.0,6.8,-15.0,65000.0,No,N
+282,Student_282,21.0,F,ST,mumbai,Uttar Pradesh,SPPU,B.Sc,AIDS,,4.0,7.9,45.0,0.0,No,nan
+283,Student_283,17.0,,OPEN,Solapur,,,mba,AIDS,2020.0,3.0,9.6,65.0,35000.0,nan,nan
+284,Student_284,17.0,female,,Pune,Maharashtra,Mumbai University,BSc,AI&DS,2018.0,2.0,9.6,55.0,0.0,,
+285,Student_285,19.0,F,OPEN,Nashik,Gujarat,Savitribai Phule Pune University,,,2020.0,4.0,-1.0,-15.0,120000.0,No,N
+286,Student_286,,nan,obc,Nashik,Kerala,Mumbai University,,AI&DS,2021.0,,7.9,,65000.0,no,No
+287,Student_287,20.0,M,,mumbai,maharashtra,Savitribai Phule Pune University,B.Tech ,Mechanical,2019.0,2.0,10.8,110.0,65000.0,,Yes
+288,Student_288,22.0,Male,SC,Solapur,UP,Mumbai University,Btech,Civil,2018.0,2.0,-1.0,55.0,35000.0,Yes,nan
+289,Student_289,21.0,M,open,PUNE,Uttar Pradesh,SPPU,mba,Computer,2020.0,4.0,4.2,,,yes,
+290,Student_290,,Female,,Solapur,Karnataka,Government Polytechnic Pune,MBA,Mechanical,2021.0,,7.9,55.0,0.0,nan,
+291,Student_291,21.0,female,NT,Pune,Kerala,IIT Bombay,B.Tech ,,2023.0,5.0,9.6,55.0,120000.0,yes,
+292,Student_292,-3.0,F,NT,Nagpur,Kerala,Savitribai Phule Pune University,Btech,Mechanical,2018.0,3.0,,,35000.0,Yes,Yes
+293,Student_293,19.0,,OBC,Nagpur,,IIT Bombay,B.Tech,AI&DS,2019.0,5.0,5.6,110.0,65000.0,,Yes
+294,Student_294,21.0,Male,open,Kolhapur,Maharashtra,Savitribai Phule Pune University,mba,IT,2023.0,5.0,4.2,55.0,65000.0,,nan
+295,Student_295,,Female,nan,mumbai,,Mumbai University,B.Sc,Electronics,2022.0,1.0,4.2,55.0,,nan,N
+296,Student_296,22.0,M,NT,Solapur,,SPPU,BSc,Civil,1890.0,2.0,7.9,-15.0,45000.0,no,Yes
+297,Student_297,20.0,Female,SC,mumbai,Karnataka,IIT Bombay,B.Tech,Civil,,2.0,10.8,-15.0,90000.0,nan,N
+298,Student_298,22.0,Male,obc,Nashik,Uttar Pradesh,,B.Sc,AI&DS,,2.0,,75.0,65000.0,Yes,
+299,Student_299,19.0,F,NT,Kolhapur,,SPPU,BSc,AIDS,2020.0,4.0,4.2,110.0,35000.0,yes,
+300,Student_300,,Female,nan,Pune,Kerala,Mumbai University,B.Tech ,Computer,2023.0,4.0,8.5,-15.0,0.0,nan,N
+301,Student_301,21.0,female,open,Pune,,SPPU,B.Tech,,2022.0,2.0,6.8,-15.0,90000.0,,
+302,Student_302,20.0,M,NT,Nashik,Kerala,Savitribai Phule Pune University,B.Tech,,2020.0,1.0,9.6,55.0,45000.0,Yes,Yes
+303,Student_303,19.0,,OPEN,Nagpur,Gujarat,SPPU,mba,Civil,2022.0,3.0,9.6,45.0,35000.0,No,nan
+304,Student_304,22.0,nan,,,Gujarat,Mumbai University,MBA,Mechanical,2022.0,,,45.0,35000.0,,N
+305,Student_305,200.0,,open,Nagpur,maharashtra,Government Polytechnic Pune,,Electronics,,3.0,7.9,65.0,90000.0,,nan
+306,Student_306,22.0,nan,ST,Nashik,Karnataka,SPPU,B.Tech ,Computer,2022.0,5.0,-1.0,110.0,45000.0,nan,Y
+307,Student_307,-3.0,nan,,mumbai,,Government Polytechnic Pune,mba,IT,2022.0,3.0,10.8,,0.0,no,Yes
+308,Student_308,22.0,M,,PUNE,Maharashtra,Government Polytechnic Pune,B.Tech,Mechanical,2022.0,2.0,6.8,55.0,,No,Yes
+309,Student_309,19.0,F,open,Solapur,Uttar Pradesh,Mumbai University,B.Tech,Mechanical,2023.0,,8.5,45.0,120000.0,yes,N
+310,Student_310,17.0,M,open,Kolhapur,Karnataka,IIT Bombay,B.Sc,Electronics,2022.0,2.0,10.8,110.0,0.0,no,No
+311,Student_311,20.0,F,OPEN,Kolhapur,,IIT Bombay,,Mechanical,2019.0,5.0,7.9,-15.0,120000.0,Yes,
+312,Student_312,19.0,M,nan,Nashik,Gujarat,,BSc,,2020.0,5.0,4.2,75.0,35000.0,Yes,Y
+313,Student_313,19.0,Female,OPEN,Solapur,Uttar Pradesh,Government Polytechnic Pune,Btech,Mechanical,2020.0,,-1.0,,90000.0,no,N
+314,Student_314,21.0,M,ST,Solapur,Kerala,Government Polytechnic Pune,Btech,IT,2018.0,1.0,9.6,95.0,,No,nan
+315,Student_315,20.0,M,OPEN,Nashik,Karnataka,Government Polytechnic Pune,B.Sc,,2023.0,3.0,10.8,95.0,45000.0,no,No
+316,Student_316,21.0,Male,NT,Kolhapur,maharashtra,Government Polytechnic Pune,mba,,2018.0,4.0,8.5,45.0,90000.0,Yes,Yes
+317,Student_317,-3.0,female,SC,Kolhapur,Maharashtra,Government Polytechnic Pune,mba,Computer,2018.0,2.0,5.6,-15.0,-5000.0,yes,Yes
+318,Student_318,200.0,Female,OPEN,Nashik,UP,Savitribai Phule Pune University,Btech,AIDS,2019.0,3.0,8.5,110.0,-5000.0,No,nan
+319,Student_319,17.0,M,obc,Pune,Kerala,,BSc,IT,1890.0,4.0,9.6,95.0,-5000.0,No,Yes
+320,Student_320,19.0,nan,open,PUNE,Gujarat,Savitribai Phule Pune University,,,2018.0,1.0,8.5,,35000.0,no,nan
+321,Student_321,200.0,female,OBC,Mumbai,Karnataka,Mumbai University,B.Sc,IT,,5.0,7.9,75.0,0.0,nan,N
+322,Student_322,-3.0,Female,obc,Pune,Maharashtra,IIT Bombay,Btech,AIDS,2022.0,4.0,-1.0,85.0,-5000.0,No,
+323,Student_323,-3.0,nan,NT,Mumbai,Karnataka,Savitribai Phule Pune University,mba,AIDS,2022.0,,10.8,-15.0,,nan,Yes
+324,Student_324,21.0,Female,,Nashik,maharashtra,Mumbai University,MBA,Civil,2021.0,2.0,6.8,,,No,
+325,Student_325,17.0,Male,ST,Mumbai,,,Btech,AIDS,2022.0,4.0,5.6,110.0,35000.0,No,nan
+326,Student_326,21.0,F,NT,Kolhapur,UP,Mumbai University,Btech,,1890.0,4.0,8.5,55.0,45000.0,Yes,Yes
+327,Student_327,18.0,Female,obc,Nashik,UP,Government Polytechnic Pune,B.Sc,Mechanical,2021.0,3.0,8.5,,,,Yes
+328,Student_328,200.0,female,nan,Solapur,Gujarat,,B.Tech ,Mechanical,2020.0,2.0,9.6,65.0,45000.0,,N
+329,Student_329,21.0,Male,obc,mumbai,Karnataka,Mumbai University,MBA,Civil,2021.0,,,,,,Y
+330,Student_330,17.0,Male,nan,Nashik,UP,Mumbai University,B.Sc,Civil,1890.0,3.0,-1.0,45.0,45000.0,yes,No
+331,Student_331,18.0,Female,OBC,Mumbai,maharashtra,,mba,Electronics,2022.0,4.0,10.8,95.0,120000.0,No,Y
+332,Student_332,17.0,female,ST,Nashik,Maharashtra,Savitribai Phule Pune University,mba,AIDS,2021.0,1.0,,85.0,0.0,yes,Yes
+333,Student_333,,female,,Mumbai,Gujarat,IIT Bombay,BSc,Computer,2022.0,1.0,6.8,95.0,35000.0,No,nan
+334,Student_334,19.0,,SC,Kolhapur,Maharashtra,IIT Bombay,B.Tech,AI&DS,2023.0,3.0,6.8,85.0,65000.0,no,
+335,Student_335,17.0,,nan,Pune,,Savitribai Phule Pune University,,AIDS,,5.0,9.6,110.0,0.0,nan,Y
+336,Student_336,19.0,,obc,Solapur,Uttar Pradesh,Government Polytechnic Pune,,Mechanical,1890.0,,7.9,55.0,35000.0,no,N
+337,Student_337,21.0,Female,SC,,,Government Polytechnic Pune,BSc,Mechanical,2023.0,2.0,8.5,110.0,45000.0,yes,No
+338,Student_338,21.0,nan,OBC,Solapur,UP,SPPU,B.Tech ,AI&DS,2019.0,,5.6,110.0,120000.0,No,
+339,Student_339,18.0,nan,ST,mumbai,Uttar Pradesh,IIT Bombay,mba,Electronics,2020.0,2.0,7.9,110.0,35000.0,nan,N
+340,Student_340,17.0,M,OPEN,PUNE,,Government Polytechnic Pune,B.Tech,,2018.0,5.0,10.8,65.0,,nan,nan
+341,Student_341,17.0,,open,Pune,UP,Savitribai Phule Pune University,MBA,IT,,5.0,-1.0,65.0,-5000.0,no,
+342,Student_342,19.0,,OPEN,Kolhapur,maharashtra,Government Polytechnic Pune,MBA,IT,2019.0,5.0,6.8,-15.0,65000.0,no,No
+343,Student_343,20.0,female,NT,Nashik,UP,Government Polytechnic Pune,Btech,Civil,2021.0,5.0,5.6,-15.0,45000.0,Yes,Yes
+344,Student_344,200.0,,open,Mumbai,Gujarat,,BSc,AI&DS,2021.0,3.0,6.8,110.0,,no,No
+345,Student_345,,Male,OPEN,Kolhapur,Uttar Pradesh,Savitribai Phule Pune University,B.Tech ,IT,2021.0,1.0,8.5,110.0,120000.0,no,
+346,Student_346,20.0,F,,,Karnataka,Government Polytechnic Pune,B.Tech,IT,2023.0,5.0,9.6,45.0,90000.0,No,N
+347,Student_347,22.0,Female,nan,PUNE,Gujarat,IIT Bombay,BSc,Mechanical,1890.0,5.0,8.5,45.0,45000.0,yes,Y
+348,Student_348,,Female,ST,Kolhapur,Maharashtra,IIT Bombay,,Electronics,2020.0,3.0,4.2,45.0,45000.0,yes,Yes
+349,Student_349,-3.0,,obc,Nashik,UP,SPPU,mba,Mechanical,2022.0,3.0,,55.0,90000.0,No,No
+350,Student_350,,Male,NT,PUNE,Maharashtra,SPPU,MBA,Civil,1890.0,,6.8,-15.0,65000.0,Yes,No
+351,Student_351,200.0,Female,,Nagpur,maharashtra,Mumbai University,B.Tech,Mechanical,2023.0,1.0,10.8,85.0,45000.0,No,No
+352,Student_352,20.0,M,NT,Nashik,,Government Polytechnic Pune,,AI&DS,2020.0,1.0,9.6,45.0,-5000.0,,No
+353,Student_353,-3.0,F,open,mumbai,Karnataka,SPPU,B.Sc,Civil,,5.0,7.9,95.0,35000.0,nan,N
+354,Student_354,22.0,Female,ST,,UP,Government Polytechnic Pune,B.Sc,AI&DS,1890.0,4.0,4.2,85.0,120000.0,no,nan
+355,Student_355,,M,SC,mumbai,Uttar Pradesh,Savitribai Phule Pune University,BSc,,2021.0,5.0,4.2,95.0,,no,
+356,Student_356,21.0,Male,obc,mumbai,Maharashtra,Savitribai Phule Pune University,B.Tech ,Electronics,1890.0,2.0,-1.0,110.0,,Yes,nan
+357,Student_357,19.0,Male,obc,Solapur,UP,Savitribai Phule Pune University,,Computer,2023.0,3.0,9.6,75.0,45000.0,,Yes
+358,Student_358,200.0,,SC,Nagpur,Gujarat,Mumbai University,mba,IT,2021.0,,,95.0,,yes,No
+359,Student_359,,M,obc,Nagpur,,Government Polytechnic Pune,,Computer,,,7.9,75.0,,no,Yes
+360,Student_360,-3.0,female,OBC,Nagpur,Uttar Pradesh,Mumbai University,,AIDS,2020.0,,6.8,65.0,35000.0,No,Y
+361,Student_361,,Male,ST,mumbai,,Government Polytechnic Pune,B.Sc,IT,1890.0,4.0,10.8,,0.0,nan,N
+362,Student_362,18.0,M,NT,Nagpur,Gujarat,Mumbai University,mba,Electronics,2022.0,,8.5,55.0,0.0,,No
+363,Student_363,17.0,M,obc,Solapur,UP,,B.Tech ,AI&DS,2022.0,4.0,4.2,55.0,65000.0,No,Y
+364,Student_364,200.0,Male,nan,Nagpur,Gujarat,Government Polytechnic Pune,,Computer,2018.0,,,,65000.0,,N
+365,Student_365,,Female,open,Nashik,Kerala,Government Polytechnic Pune,Btech,Mechanical,2023.0,2.0,6.8,65.0,,,Y
+366,Student_366,-3.0,F,SC,Nashik,Karnataka,SPPU,B.Sc,Computer,2022.0,4.0,5.6,65.0,45000.0,,
+367,Student_367,22.0,Female,,Pune,maharashtra,,B.Sc,AIDS,2021.0,3.0,,-15.0,,No,No
+368,Student_368,21.0,nan,OBC,,Uttar Pradesh,Government Polytechnic Pune,B.Tech ,IT,2023.0,5.0,9.6,-15.0,,nan,Yes
+369,Student_369,20.0,Male,,,maharashtra,,B.Tech,Civil,2019.0,,6.8,65.0,-5000.0,No,
+370,Student_370,17.0,Male,OPEN,Kolhapur,,Savitribai Phule Pune University,BSc,,2021.0,1.0,7.9,-15.0,35000.0,No,No
+371,Student_371,200.0,,ST,Kolhapur,Gujarat,SPPU,B.Tech,Mechanical,2018.0,5.0,4.2,,,Yes,nan
+372,Student_372,21.0,Female,,Solapur,maharashtra,Savitribai Phule Pune University,MBA,,2022.0,4.0,10.8,65.0,0.0,Yes,
+373,Student_373,17.0,Female,SC,Mumbai,UP,IIT Bombay,mba,Mechanical,2018.0,4.0,5.6,65.0,65000.0,Yes,
+374,Student_374,-3.0,Male,open,Mumbai,,SPPU,B.Tech,Computer,2022.0,5.0,8.5,45.0,35000.0,yes,N
+375,Student_375,22.0,,nan,,Gujarat,SPPU,B.Tech ,AIDS,2019.0,5.0,,110.0,120000.0,,No
+376,Student_376,17.0,M,nan,Pune,UP,SPPU,B.Sc,IT,2023.0,5.0,5.6,95.0,35000.0,No,N
+377,Student_377,200.0,female,ST,Kolhapur,UP,SPPU,,Electronics,,1.0,7.9,75.0,90000.0,yes,N
+378,Student_378,22.0,nan,OPEN,Nagpur,Kerala,Mumbai University,mba,Computer,2023.0,5.0,10.8,75.0,-5000.0,nan,Yes
+379,Student_379,18.0,F,ST,,Gujarat,,mba,Mechanical,,1.0,4.2,110.0,35000.0,Yes,No
+380,Student_380,22.0,,SC,Nagpur,Karnataka,SPPU,B.Sc,Mechanical,,3.0,,75.0,120000.0,Yes,nan
+381,Student_381,21.0,,NT,Mumbai,,IIT Bombay,B.Tech ,AIDS,1890.0,4.0,4.2,55.0,120000.0,No,N
+382,Student_382,18.0,M,obc,Pune,Uttar Pradesh,Savitribai Phule Pune University,mba,AI&DS,2020.0,2.0,7.9,-15.0,0.0,yes,nan
+383,Student_383,,Female,obc,,Maharashtra,Savitribai Phule Pune University,mba,Mechanical,2021.0,,8.5,65.0,,No,Y
+384,Student_384,22.0,F,nan,Kolhapur,Karnataka,Savitribai Phule Pune University,B.Tech ,AI&DS,2019.0,2.0,4.2,45.0,,Yes,No
+385,Student_385,,female,,,Kerala,IIT Bombay,,AIDS,1890.0,4.0,10.8,65.0,,no,Y
+386,Student_386,-3.0,,OPEN,PUNE,Karnataka,Savitribai Phule Pune University,B.Sc,Computer,2018.0,2.0,-1.0,65.0,35000.0,,Yes
+387,Student_387,22.0,Male,NT,Nagpur,Karnataka,Savitribai Phule Pune University,B.Tech ,Mechanical,,4.0,10.8,95.0,0.0,No,N
+388,Student_388,21.0,F,NT,Pune,,Savitribai Phule Pune University,BSc,,2020.0,3.0,-1.0,45.0,35000.0,no,Y
+389,Student_389,,,ST,Mumbai,,Savitribai Phule Pune University,,Civil,2018.0,3.0,-1.0,75.0,65000.0,No,N
+390,Student_390,17.0,nan,open,Mumbai,,Savitribai Phule Pune University,B.Tech,IT,1890.0,4.0,4.2,55.0,120000.0,Yes,No
+391,Student_391,,F,OPEN,,,SPPU,MBA,,1890.0,3.0,10.8,45.0,35000.0,nan,nan
+392,Student_392,19.0,,ST,,Gujarat,Savitribai Phule Pune University,BSc,,2018.0,2.0,9.6,85.0,120000.0,yes,N
+393,Student_393,20.0,F,open,PUNE,Gujarat,Government Polytechnic Pune,B.Sc,Civil,2022.0,2.0,6.8,65.0,0.0,yes,No
+394,Student_394,18.0,nan,ST,mumbai,Kerala,SPPU,mba,,2019.0,4.0,4.2,,65000.0,,No
+395,Student_395,,,NT,Kolhapur,UP,Mumbai University,MBA,Mechanical,2020.0,2.0,9.6,,-5000.0,yes,N
+396,Student_396,200.0,,open,Solapur,Maharashtra,Mumbai University,Btech,Mechanical,2022.0,1.0,7.9,110.0,0.0,No,No
+397,Student_397,17.0,F,OBC,Mumbai,Uttar Pradesh,Mumbai University,Btech,Electronics,2023.0,,5.6,55.0,45000.0,No,N
+398,Student_398,17.0,F,open,Nagpur,Uttar Pradesh,,B.Tech,AI&DS,2023.0,4.0,6.8,55.0,120000.0,No,Yes
+399,Student_399,21.0,female,open,Solapur,maharashtra,Government Polytechnic Pune,,Mechanical,2022.0,2.0,7.9,110.0,45000.0,nan,
+400,Student_400,200.0,Female,OPEN,Nagpur,Uttar Pradesh,SPPU,BSc,AIDS,2019.0,3.0,-1.0,75.0,,no,
+401,Student_401,17.0,M,obc,PUNE,Uttar Pradesh,Mumbai University,MBA,AI&DS,2022.0,1.0,4.2,,120000.0,Yes,
+402,Student_402,19.0,F,NT,PUNE,Karnataka,IIT Bombay,mba,Civil,1890.0,4.0,-1.0,,35000.0,no,N
+403,Student_403,,nan,obc,mumbai,UP,IIT Bombay,B.Tech ,AIDS,2023.0,4.0,-1.0,85.0,35000.0,yes,No
+404,Student_404,18.0,Female,OBC,,Maharashtra,Mumbai University,BSc,,2019.0,3.0,-1.0,110.0,120000.0,nan,
+405,Student_405,19.0,female,,Nashik,Kerala,Mumbai University,B.Tech ,AIDS,2023.0,,6.8,,90000.0,nan,Y
+406,Student_406,19.0,female,OBC,,,Government Polytechnic Pune,Btech,Computer,2022.0,2.0,10.8,75.0,65000.0,No,Yes
+407,Student_407,-3.0,female,OPEN,PUNE,Uttar Pradesh,SPPU,BSc,Computer,1890.0,3.0,9.6,85.0,,yes,
+408,Student_408,200.0,M,open,Kolhapur,Karnataka,Government Polytechnic Pune,mba,Mechanical,2022.0,4.0,7.9,45.0,45000.0,nan,Yes
+409,Student_409,19.0,female,,Nagpur,maharashtra,SPPU,MBA,Computer,2018.0,4.0,,45.0,45000.0,Yes,Y
+410,Student_410,21.0,Male,OBC,Solapur,,Savitribai Phule Pune University,,Computer,2018.0,3.0,4.2,110.0,35000.0,No,N
+411,Student_411,200.0,F,OPEN,PUNE,Uttar Pradesh,SPPU,,AIDS,,2.0,4.2,85.0,,,nan
+412,Student_412,200.0,female,SC,Nagpur,UP,Savitribai Phule Pune University,,Mechanical,2023.0,2.0,10.8,,,nan,Yes
+413,Student_413,18.0,Male,obc,Kolhapur,Maharashtra,Mumbai University,,Electronics,1890.0,3.0,4.2,110.0,90000.0,Yes,nan
+414,Student_414,17.0,nan,,Nagpur,,IIT Bombay,BSc,Civil,2019.0,,4.2,75.0,,,Yes
+415,Student_415,18.0,M,SC,Nashik,Kerala,,BSc,Electronics,,1.0,6.8,-15.0,35000.0,nan,nan
+416,Student_416,-3.0,M,OBC,Mumbai,Kerala,Mumbai University,MBA,IT,1890.0,,5.6,110.0,35000.0,nan,Yes
+417,Student_417,200.0,Male,obc,Nashik,Kerala,,BSc,Electronics,2021.0,5.0,9.6,,35000.0,,
+418,Student_418,21.0,M,open,Solapur,maharashtra,Savitribai Phule Pune University,B.Tech ,AIDS,1890.0,2.0,9.6,75.0,-5000.0,Yes,nan
+419,Student_419,,M,OBC,Nashik,Maharashtra,Savitribai Phule Pune University,MBA,AI&DS,2019.0,,,-15.0,-5000.0,No,N
+420,Student_420,18.0,Male,,Nashik,Maharashtra,,B.Sc,Computer,2020.0,5.0,10.8,65.0,65000.0,No,N
+421,Student_421,21.0,F,OPEN,Kolhapur,Karnataka,,B.Tech ,Civil,2019.0,,5.6,110.0,65000.0,nan,nan
+422,Student_422,-3.0,,open,Kolhapur,Karnataka,SPPU,B.Tech,IT,2021.0,2.0,7.9,45.0,90000.0,nan,Y
+423,Student_423,200.0,M,NT,PUNE,Uttar Pradesh,,B.Tech ,,2021.0,3.0,8.5,95.0,120000.0,Yes,Y
+424,Student_424,20.0,Female,OPEN,Mumbai,Uttar Pradesh,SPPU,BSc,IT,2018.0,3.0,-1.0,75.0,0.0,yes,Y
+425,Student_425,20.0,female,obc,Nagpur,Uttar Pradesh,Government Polytechnic Pune,,AI&DS,2023.0,2.0,4.2,,-5000.0,nan,nan
+426,Student_426,,M,OBC,mumbai,Maharashtra,Mumbai University,MBA,,2019.0,4.0,4.2,45.0,120000.0,,
+427,Student_427,21.0,Female,OBC,Mumbai,Kerala,IIT Bombay,mba,Computer,2022.0,4.0,-1.0,110.0,90000.0,,nan
+428,Student_428,22.0,Female,ST,Kolhapur,Kerala,SPPU,B.Tech ,AIDS,2021.0,,4.2,110.0,90000.0,yes,N
+429,Student_429,200.0,female,nan,Mumbai,UP,SPPU,B.Tech,AI&DS,2019.0,4.0,-1.0,-15.0,65000.0,Yes,Y
+430,Student_430,200.0,,obc,,UP,,B.Tech ,Mechanical,2019.0,1.0,8.5,45.0,120000.0,Yes,nan
+431,Student_431,,Female,,PUNE,UP,Government Polytechnic Pune,B.Sc,Mechanical,2020.0,5.0,8.5,,0.0,no,Y
+432,Student_432,-3.0,Female,NT,,Karnataka,,BSc,Mechanical,2018.0,,8.5,55.0,35000.0,yes,N
+433,Student_433,-3.0,,open,Pune,Gujarat,Savitribai Phule Pune University,Btech,Civil,2023.0,2.0,4.2,65.0,-5000.0,yes,Yes
+434,Student_434,,,obc,Mumbai,Gujarat,Mumbai University,mba,,2022.0,,6.8,-15.0,,Yes,Y
+435,Student_435,19.0,F,ST,mumbai,maharashtra,Government Polytechnic Pune,Btech,Civil,2021.0,4.0,,-15.0,,Yes,nan
+436,Student_436,19.0,F,ST,Nagpur,maharashtra,Government Polytechnic Pune,BSc,AI&DS,2019.0,3.0,,-15.0,45000.0,no,Yes
+437,Student_437,19.0,Male,NT,Mumbai,Maharashtra,Mumbai University,MBA,Computer,2022.0,3.0,,45.0,90000.0,No,nan
+438,Student_438,22.0,M,OPEN,mumbai,,Government Polytechnic Pune,Btech,AI&DS,2021.0,5.0,10.8,45.0,90000.0,No,Y
+439,Student_439,18.0,M,NT,Nagpur,Uttar Pradesh,Government Polytechnic Pune,MBA,IT,2019.0,1.0,,85.0,120000.0,No,nan
+440,Student_440,21.0,M,OBC,Pune,Maharashtra,,Btech,AIDS,2018.0,4.0,7.9,,,,No
+441,Student_441,18.0,,,Pune,,Government Polytechnic Pune,MBA,Mechanical,2019.0,3.0,8.5,95.0,90000.0,yes,Yes
+442,Student_442,21.0,F,OBC,Nashik,,SPPU,B.Tech ,AIDS,2021.0,2.0,7.9,45.0,120000.0,No,Yes
+443,Student_443,22.0,female,OPEN,Nagpur,Karnataka,SPPU,Btech,Civil,2021.0,2.0,9.6,85.0,65000.0,No,No
+444,Student_444,20.0,nan,OBC,,Gujarat,Savitribai Phule Pune University,B.Tech ,Mechanical,1890.0,4.0,6.8,75.0,120000.0,no,Yes
+445,Student_445,22.0,M,SC,PUNE,maharashtra,Government Polytechnic Pune,B.Sc,IT,2018.0,5.0,5.6,65.0,90000.0,Yes,nan
+446,Student_446,-3.0,female,obc,,Maharashtra,Mumbai University,Btech,Electronics,1890.0,2.0,-1.0,95.0,-5000.0,,Y
+447,Student_447,200.0,Female,ST,Nashik,,Mumbai University,B.Sc,Civil,2022.0,1.0,7.9,95.0,-5000.0,nan,Yes
+448,Student_448,17.0,Male,NT,,UP,Government Polytechnic Pune,B.Sc,Computer,2019.0,,,45.0,90000.0,,No
+449,Student_449,-3.0,,OBC,Pune,Maharashtra,Savitribai Phule Pune University,B.Tech ,IT,1890.0,5.0,10.8,55.0,0.0,no,nan
+450,Student_450,22.0,Male,OBC,,Karnataka,Savitribai Phule Pune University,B.Sc,Computer,,4.0,7.9,55.0,45000.0,No,nan
+451,Student_451,21.0,Female,OBC,Nashik,Kerala,Government Polytechnic Pune,B.Tech ,Electronics,,4.0,,45.0,0.0,Yes,Y
+452,Student_452,17.0,M,,Solapur,Gujarat,Savitribai Phule Pune University,B.Tech,Electronics,2023.0,,9.6,75.0,0.0,yes,No
+453,Student_453,21.0,Female,open,Pune,Kerala,Government Polytechnic Pune,Btech,Computer,2022.0,5.0,-1.0,85.0,0.0,nan,nan
+454,Student_454,200.0,female,SC,Mumbai,Maharashtra,Savitribai Phule Pune University,Btech,Electronics,2019.0,,6.8,85.0,65000.0,yes,N
+455,Student_455,17.0,female,OPEN,Kolhapur,Maharashtra,Government Polytechnic Pune,B.Tech ,Computer,2022.0,1.0,7.9,45.0,120000.0,nan,N
+456,Student_456,,Female,ST,,Kerala,SPPU,Btech,Electronics,1890.0,5.0,10.8,95.0,0.0,No,Yes
+457,Student_457,18.0,M,SC,PUNE,Maharashtra,SPPU,BSc,AIDS,2021.0,4.0,-1.0,,65000.0,nan,N
+458,Student_458,17.0,Female,OBC,Nashik,maharashtra,Savitribai Phule Pune University,,Civil,2020.0,1.0,4.2,-15.0,120000.0,Yes,Yes
+459,Student_459,200.0,M,nan,Mumbai,Uttar Pradesh,,MBA,Mechanical,2020.0,4.0,9.6,,45000.0,nan,
+460,Student_460,,M,open,Kolhapur,Karnataka,Mumbai University,B.Sc,Civil,2021.0,4.0,-1.0,95.0,90000.0,yes,N
+461,Student_461,17.0,M,OPEN,Nashik,Karnataka,Savitribai Phule Pune University,Btech,AI&DS,,5.0,6.8,95.0,120000.0,nan,Yes
+462,Student_462,20.0,F,,Solapur,,Savitribai Phule Pune University,BSc,AI&DS,2020.0,3.0,9.6,110.0,-5000.0,nan,No
+463,Student_463,,Male,OPEN,Pune,Karnataka,Mumbai University,B.Tech ,Computer,2022.0,,4.2,75.0,120000.0,,nan
+464,Student_464,200.0,nan,obc,Pune,Maharashtra,Savitribai Phule Pune University,MBA,Computer,1890.0,4.0,-1.0,65.0,65000.0,no,
+465,Student_465,21.0,M,SC,Nashik,Maharashtra,Government Polytechnic Pune,B.Sc,IT,2023.0,4.0,9.6,110.0,90000.0,Yes,N
+466,Student_466,-3.0,M,ST,,maharashtra,Savitribai Phule Pune University,B.Tech,Electronics,1890.0,5.0,9.6,75.0,45000.0,No,Yes
+467,Student_467,200.0,female,OPEN,Solapur,Karnataka,SPPU,,Electronics,2020.0,2.0,5.6,95.0,35000.0,,No
+468,Student_468,,Male,OPEN,Mumbai,Uttar Pradesh,Mumbai University,mba,Computer,2019.0,5.0,4.2,110.0,120000.0,,Y
+469,Student_469,20.0,F,obc,Pune,Gujarat,,Btech,IT,2021.0,4.0,10.8,-15.0,90000.0,Yes,Y
+470,Student_470,19.0,,open,Solapur,Kerala,SPPU,Btech,Computer,1890.0,,5.6,,45000.0,,Y
+471,Student_471,22.0,nan,open,Nashik,Kerala,Savitribai Phule Pune University,B.Tech,,2022.0,2.0,-1.0,55.0,90000.0,,Yes
+472,Student_472,21.0,Male,obc,Kolhapur,Karnataka,,mba,AI&DS,2018.0,5.0,5.6,45.0,35000.0,yes,No
+473,Student_473,18.0,Male,nan,Pune,,Savitribai Phule Pune University,,Civil,2018.0,2.0,,,90000.0,no,No
+474,Student_474,18.0,M,obc,mumbai,Kerala,SPPU,BSc,AI&DS,2022.0,2.0,4.2,65.0,45000.0,No,nan
+475,Student_475,22.0,Male,OPEN,mumbai,Karnataka,,MBA,,2019.0,2.0,6.8,65.0,,nan,Y
+476,Student_476,18.0,female,,Nashik,Uttar Pradesh,IIT Bombay,B.Tech ,IT,2022.0,,6.8,85.0,120000.0,,N
+477,Student_477,19.0,Male,NT,Kolhapur,,Mumbai University,,AIDS,1890.0,4.0,7.9,,90000.0,nan,N
+478,Student_478,18.0,nan,,Mumbai,Karnataka,IIT Bombay,B.Tech,Computer,2022.0,,9.6,-15.0,,nan,No
+479,Student_479,200.0,nan,NT,PUNE,UP,Mumbai University,,Computer,2022.0,3.0,10.8,,35000.0,,
+480,Student_480,18.0,Female,ST,Kolhapur,Gujarat,IIT Bombay,BSc,Mechanical,,1.0,10.8,75.0,65000.0,nan,nan
+481,Student_481,19.0,Male,SC,Pune,Karnataka,Mumbai University,,AIDS,2019.0,3.0,9.6,95.0,120000.0,nan,Y
+482,Student_482,-3.0,nan,open,Pune,Kerala,,B.Sc,Electronics,2023.0,4.0,,55.0,,Yes,Yes
+483,Student_483,,nan,open,,,Government Polytechnic Pune,B.Sc,Computer,1890.0,5.0,,-15.0,90000.0,nan,N
+484,Student_484,22.0,F,nan,Nagpur,Kerala,Government Polytechnic Pune,Btech,Computer,2018.0,5.0,4.2,75.0,120000.0,no,
+485,Student_485,,,ST,Pune,Kerala,,B.Sc,Electronics,2019.0,,-1.0,110.0,,,Yes
+486,Student_486,-3.0,nan,,Nagpur,Uttar Pradesh,SPPU,BSc,Computer,2019.0,,6.8,110.0,65000.0,no,
+487,Student_487,20.0,M,OPEN,Solapur,Maharashtra,Mumbai University,B.Tech,Civil,2023.0,3.0,10.8,95.0,90000.0,,Yes
+488,Student_488,19.0,female,obc,Nagpur,Gujarat,Government Polytechnic Pune,,Civil,,3.0,6.8,,,no,
+489,Student_489,18.0,female,obc,mumbai,Uttar Pradesh,SPPU,mba,Computer,,5.0,10.8,75.0,0.0,no,Yes
+490,Student_490,22.0,F,open,mumbai,Karnataka,Savitribai Phule Pune University,MBA,AIDS,1890.0,2.0,9.6,110.0,35000.0,Yes,Y
+491,Student_491,17.0,F,obc,Nagpur,,SPPU,Btech,Civil,2020.0,,6.8,55.0,65000.0,No,N
+492,Student_492,21.0,F,,Nashik,UP,Savitribai Phule Pune University,BSc,Computer,2022.0,,10.8,-15.0,65000.0,,nan
+493,Student_493,20.0,nan,open,Kolhapur,Uttar Pradesh,Government Polytechnic Pune,BSc,IT,2023.0,3.0,,-15.0,120000.0,nan,
+494,Student_494,200.0,Female,nan,Mumbai,,Government Polytechnic Pune,B.Tech,AIDS,,,4.2,95.0,35000.0,no,
+495,Student_495,21.0,F,ST,Pune,Gujarat,Government Polytechnic Pune,BSc,AI&DS,2021.0,,7.9,,90000.0,yes,nan
+496,Student_496,21.0,nan,obc,Nashik,maharashtra,IIT Bombay,B.Tech,Electronics,,1.0,4.2,-15.0,65000.0,yes,N
+497,Student_497,17.0,Female,obc,Mumbai,Gujarat,SPPU,B.Sc,Electronics,,5.0,5.6,110.0,,yes,No
+498,Student_498,22.0,F,nan,Nagpur,Karnataka,,Btech,Mechanical,,4.0,5.6,95.0,90000.0,nan,No
+499,Student_499,19.0,Female,,Nashik,,,B.Sc,AI&DS,2023.0,1.0,10.8,65.0,45000.0,no,Yes
+500,Student_500,22.0,nan,OPEN,Nashik,UP,,B.Tech ,IT,2020.0,,4.2,45.0,0.0,yes,No
+501,Student_501,,nan,obc,PUNE,Maharashtra,,B.Tech,IT,,,9.6,75.0,35000.0,,
+502,Student_502,,nan,nan,Solapur,maharashtra,IIT Bombay,,,2021.0,1.0,6.8,75.0,0.0,Yes,Yes
+503,Student_503,200.0,nan,open,PUNE,UP,Mumbai University,Btech,,2020.0,4.0,5.6,45.0,0.0,No,Y
+504,Student_504,22.0,female,,Mumbai,Karnataka,Government Polytechnic Pune,mba,Mechanical,2022.0,2.0,5.6,95.0,65000.0,No,No
+505,Student_505,200.0,female,OPEN,Nashik,Maharashtra,,MBA,Civil,2022.0,3.0,-1.0,110.0,35000.0,nan,
+506,Student_506,21.0,Male,open,Nashik,UP,,B.Tech,Computer,2019.0,4.0,7.9,45.0,45000.0,nan,
+507,Student_507,-3.0,,SC,Kolhapur,Gujarat,Mumbai University,,Civil,2019.0,2.0,7.9,75.0,-5000.0,nan,nan
+508,Student_508,200.0,nan,open,Kolhapur,Uttar Pradesh,,B.Sc,Electronics,2021.0,1.0,7.9,85.0,45000.0,,
+509,Student_509,200.0,nan,ST,mumbai,Gujarat,Government Polytechnic Pune,B.Tech ,Computer,2021.0,,4.2,45.0,0.0,no,nan
+510,Student_510,-3.0,Male,nan,mumbai,Uttar Pradesh,,B.Tech ,AIDS,2023.0,2.0,9.6,,,,Y
+511,Student_511,20.0,nan,SC,Mumbai,,Government Polytechnic Pune,MBA,Computer,2020.0,3.0,10.8,65.0,45000.0,No,Y
+512,Student_512,20.0,,obc,Kolhapur,Karnataka,SPPU,B.Sc,Mechanical,1890.0,3.0,,,,no,Y
+513,Student_513,200.0,nan,NT,Kolhapur,UP,SPPU,B.Tech,,2019.0,5.0,,65.0,,,Yes
+514,Student_514,17.0,,SC,Nagpur,Kerala,Mumbai University,MBA,AIDS,2020.0,3.0,6.8,65.0,-5000.0,Yes,No
+515,Student_515,17.0,M,OBC,Kolhapur,Karnataka,SPPU,B.Tech,Civil,2020.0,2.0,,95.0,,yes,Yes
+516,Student_516,,M,,Nashik,,SPPU,B.Sc,AIDS,2022.0,5.0,8.5,95.0,0.0,no,nan
+517,Student_517,200.0,F,OBC,,Uttar Pradesh,SPPU,BSc,AIDS,2022.0,5.0,-1.0,45.0,-5000.0,Yes,N
+518,Student_518,17.0,Female,nan,PUNE,Maharashtra,SPPU,mba,IT,2023.0,2.0,-1.0,85.0,35000.0,Yes,No
+519,Student_519,19.0,female,nan,Pune,Uttar Pradesh,IIT Bombay,,IT,2022.0,1.0,-1.0,95.0,0.0,yes,No
+520,Student_520,200.0,,nan,Kolhapur,Maharashtra,Mumbai University,B.Tech,Mechanical,2022.0,4.0,,110.0,0.0,no,Yes
+521,Student_521,21.0,Female,obc,Nagpur,UP,Mumbai University,B.Tech,,2021.0,4.0,6.8,75.0,0.0,Yes,Y
+522,Student_522,19.0,,SC,Nagpur,Kerala,,B.Tech ,Civil,2018.0,3.0,5.6,85.0,45000.0,nan,
+523,Student_523,22.0,female,,Mumbai,Karnataka,Government Polytechnic Pune,,AI&DS,2021.0,3.0,7.9,65.0,0.0,No,Y
+524,Student_524,-3.0,M,SC,Nashik,Uttar Pradesh,SPPU,B.Sc,AI&DS,2021.0,,7.9,55.0,0.0,,N
+525,Student_525,17.0,Male,ST,Kolhapur,Karnataka,Government Polytechnic Pune,BSc,IT,,5.0,4.2,75.0,65000.0,nan,No
+526,Student_526,22.0,M,ST,Kolhapur,Gujarat,SPPU,MBA,,,3.0,5.6,110.0,45000.0,No,nan
+527,Student_527,20.0,Female,OBC,Nagpur,Uttar Pradesh,Mumbai University,,Mechanical,,,6.8,,0.0,,Yes
+528,Student_528,21.0,,NT,mumbai,Karnataka,IIT Bombay,,AI&DS,1890.0,2.0,4.2,-15.0,-5000.0,,N
+529,Student_529,22.0,Female,OBC,Nashik,,Government Polytechnic Pune,B.Sc,,1890.0,1.0,9.6,95.0,,no,Y
+530,Student_530,-3.0,Male,,Solapur,Karnataka,IIT Bombay,Btech,Civil,2020.0,4.0,9.6,-15.0,90000.0,No,N
+531,Student_531,17.0,Female,,Pune,Maharashtra,IIT Bombay,mba,IT,2019.0,,8.5,-15.0,,Yes,
+532,Student_532,22.0,F,obc,Mumbai,Kerala,Mumbai University,,AI&DS,1890.0,1.0,4.2,-15.0,90000.0,no,Y
+533,Student_533,20.0,,nan,Solapur,Maharashtra,Savitribai Phule Pune University,,Civil,2023.0,5.0,7.9,45.0,,No,No
+534,Student_534,22.0,Female,nan,Nashik,Kerala,SPPU,Btech,AIDS,2021.0,,,95.0,45000.0,nan,Y
+535,Student_535,17.0,nan,open,Kolhapur,maharashtra,Savitribai Phule Pune University,BSc,Electronics,1890.0,2.0,9.6,,90000.0,no,Y
+536,Student_536,18.0,Female,ST,Solapur,Karnataka,Savitribai Phule Pune University,mba,AI&DS,2023.0,1.0,,,35000.0,nan,Yes
+537,Student_537,200.0,M,ST,Nashik,UP,,BSc,AI&DS,2022.0,4.0,,75.0,-5000.0,Yes,Yes
+538,Student_538,200.0,,OBC,PUNE,maharashtra,IIT Bombay,B.Tech,IT,2022.0,5.0,-1.0,75.0,65000.0,yes,
+539,Student_539,200.0,Female,SC,PUNE,Maharashtra,Savitribai Phule Pune University,,,2023.0,,7.9,,0.0,,nan
+540,Student_540,19.0,Male,ST,,UP,Savitribai Phule Pune University,B.Tech ,IT,2022.0,1.0,10.8,85.0,120000.0,No,nan
+541,Student_541,20.0,Male,,Pune,maharashtra,Savitribai Phule Pune University,Btech,Mechanical,2018.0,5.0,7.9,65.0,35000.0,No,
+542,Student_542,,F,NT,Solapur,Maharashtra,SPPU,B.Sc,AIDS,2020.0,5.0,-1.0,75.0,45000.0,yes,No
+543,Student_543,21.0,Female,NT,Kolhapur,Uttar Pradesh,,MBA,Civil,2019.0,5.0,-1.0,75.0,-5000.0,No,
+544,Student_544,-3.0,nan,ST,PUNE,Uttar Pradesh,Government Polytechnic Pune,B.Tech ,AI&DS,2021.0,5.0,5.6,,35000.0,,Y
+545,Student_545,19.0,M,,mumbai,Uttar Pradesh,Government Polytechnic Pune,B.Tech ,Civil,,,6.8,110.0,-5000.0,Yes,N
+546,Student_546,200.0,M,,PUNE,Kerala,Savitribai Phule Pune University,MBA,,1890.0,5.0,7.9,45.0,90000.0,nan,Y
+547,Student_547,22.0,Female,SC,Nashik,Karnataka,Savitribai Phule Pune University,mba,AI&DS,2019.0,1.0,10.8,110.0,65000.0,Yes,
+548,Student_548,200.0,M,OPEN,Kolhapur,Uttar Pradesh,Government Polytechnic Pune,mba,AIDS,2022.0,5.0,6.8,65.0,120000.0,yes,No
+549,Student_549,19.0,Male,OPEN,,maharashtra,Government Polytechnic Pune,B.Sc,,2020.0,2.0,9.6,110.0,35000.0,no,Yes
+550,Student_550,20.0,,OPEN,Nashik,Uttar Pradesh,IIT Bombay,B.Tech ,IT,1890.0,3.0,,95.0,0.0,,Yes
+551,Student_551,17.0,M,open,Kolhapur,Maharashtra,Mumbai University,B.Tech,AIDS,2020.0,3.0,9.6,95.0,45000.0,yes,No
+552,Student_552,19.0,M,nan,mumbai,maharashtra,SPPU,B.Sc,IT,,,6.8,45.0,90000.0,No,Y
+553,Student_553,21.0,F,SC,Solapur,UP,,MBA,Computer,2019.0,1.0,-1.0,45.0,90000.0,yes,nan
+554,Student_554,20.0,F,NT,mumbai,Kerala,Mumbai University,BSc,AIDS,1890.0,2.0,5.6,65.0,90000.0,No,N
+555,Student_555,22.0,female,SC,Solapur,Karnataka,Savitribai Phule Pune University,mba,Computer,2020.0,4.0,6.8,95.0,65000.0,No,Y
+556,Student_556,,Male,obc,,maharashtra,Savitribai Phule Pune University,B.Tech,AI&DS,2020.0,3.0,4.2,110.0,65000.0,,Y
+557,Student_557,20.0,Male,ST,Pune,maharashtra,IIT Bombay,MBA,Electronics,,,9.6,55.0,65000.0,No,Yes
+558,Student_558,-3.0,,,mumbai,Karnataka,Government Polytechnic Pune,,AIDS,2018.0,2.0,9.6,-15.0,,,
+559,Student_559,21.0,nan,ST,Solapur,,Savitribai Phule Pune University,B.Tech ,Mechanical,,4.0,4.2,-15.0,0.0,No,Y
+560,Student_560,-3.0,M,,mumbai,Maharashtra,Mumbai University,mba,Civil,2023.0,2.0,7.9,110.0,35000.0,yes,Y
+561,Student_561,18.0,,open,PUNE,UP,Mumbai University,mba,Computer,1890.0,2.0,7.9,-15.0,65000.0,Yes,Y
+562,Student_562,21.0,Male,nan,Nashik,,IIT Bombay,B.Tech ,IT,2020.0,1.0,5.6,85.0,90000.0,yes,No
+563,Student_563,19.0,Male,open,Kolhapur,Kerala,SPPU,B.Tech,Civil,2019.0,5.0,8.5,75.0,,nan,
+564,Student_564,-3.0,,SC,PUNE,maharashtra,SPPU,B.Tech ,,2018.0,4.0,5.6,45.0,65000.0,nan,nan
+565,Student_565,22.0,,open,,Maharashtra,,BSc,Mechanical,2020.0,3.0,7.9,,0.0,Yes,Y
+566,Student_566,17.0,M,ST,Solapur,Kerala,IIT Bombay,,Computer,2018.0,,-1.0,110.0,-5000.0,no,No
+567,Student_567,-3.0,,open,Solapur,maharashtra,Savitribai Phule Pune University,BSc,,,,,95.0,,Yes,No
+568,Student_568,18.0,female,nan,Solapur,Maharashtra,IIT Bombay,Btech,IT,1890.0,3.0,9.6,95.0,35000.0,yes,nan
+569,Student_569,18.0,nan,OBC,Solapur,Kerala,Savitribai Phule Pune University,BSc,AIDS,2021.0,1.0,4.2,45.0,65000.0,,Y
+570,Student_570,21.0,,nan,Kolhapur,,,Btech,AIDS,2020.0,1.0,-1.0,-15.0,,no,No
+571,Student_571,18.0,nan,OPEN,Nagpur,Gujarat,,B.Tech ,Electronics,2020.0,2.0,5.6,65.0,0.0,no,nan
+572,Student_572,19.0,M,SC,Mumbai,Uttar Pradesh,SPPU,mba,Computer,2018.0,,7.9,-15.0,-5000.0,yes,nan
+573,Student_573,,F,,Pune,Kerala,Savitribai Phule Pune University,B.Tech,Computer,2020.0,2.0,-1.0,45.0,45000.0,,Y
+574,Student_574,18.0,,NT,Solapur,Gujarat,,B.Sc,AIDS,2020.0,4.0,4.2,75.0,90000.0,no,nan
+575,Student_575,19.0,F,open,PUNE,Uttar Pradesh,IIT Bombay,B.Tech,Civil,,2.0,9.6,45.0,-5000.0,yes,Yes
+576,Student_576,18.0,,obc,Nashik,,Savitribai Phule Pune University,MBA,Electronics,2019.0,,8.5,,45000.0,Yes,No
+577,Student_577,22.0,M,OBC,Pune,Uttar Pradesh,,,,2022.0,2.0,8.5,55.0,35000.0,nan,
+578,Student_578,,,obc,,Karnataka,Savitribai Phule Pune University,BSc,,2019.0,,-1.0,85.0,65000.0,Yes,No
+579,Student_579,19.0,Female,nan,Solapur,maharashtra,Mumbai University,BSc,IT,,5.0,8.5,110.0,90000.0,Yes,
+580,Student_580,,Female,open,mumbai,Kerala,SPPU,Btech,Mechanical,2022.0,1.0,6.8,110.0,65000.0,Yes,N
+581,Student_581,-3.0,F,NT,Pune,Karnataka,SPPU,mba,Civil,2019.0,4.0,,110.0,45000.0,Yes,nan
+582,Student_582,18.0,nan,obc,Mumbai,Karnataka,IIT Bombay,B.Tech,AI&DS,2022.0,2.0,9.6,,45000.0,yes,nan
+583,Student_583,,female,,,Kerala,Savitribai Phule Pune University,BSc,Mechanical,2021.0,5.0,8.5,85.0,0.0,nan,N
+584,Student_584,17.0,female,,Pune,Gujarat,Mumbai University,MBA,IT,2021.0,,6.8,,120000.0,Yes,Yes
+585,Student_585,17.0,,open,Pune,Gujarat,,,Computer,2020.0,4.0,8.5,85.0,45000.0,No,N
+586,Student_586,22.0,Male,,Nashik,Kerala,Government Polytechnic Pune,B.Tech ,IT,1890.0,1.0,7.9,45.0,35000.0,Yes,Yes
+587,Student_587,18.0,nan,OBC,mumbai,Kerala,Government Polytechnic Pune,,IT,,3.0,-1.0,65.0,45000.0,No,nan
+588,Student_588,200.0,nan,OBC,Mumbai,Gujarat,,BSc,IT,2018.0,2.0,5.6,110.0,65000.0,yes,No
+589,Student_589,21.0,Female,nan,Pune,Karnataka,Mumbai University,mba,Mechanical,2022.0,4.0,6.8,110.0,35000.0,No,No
+590,Student_590,19.0,nan,,Kolhapur,Uttar Pradesh,,,Computer,2019.0,4.0,-1.0,75.0,65000.0,nan,Y
+591,Student_591,,Female,obc,mumbai,Gujarat,Mumbai University,BSc,Computer,,1.0,6.8,110.0,90000.0,no,Yes
+592,Student_592,21.0,M,NT,Kolhapur,,Savitribai Phule Pune University,MBA,,2019.0,5.0,5.6,75.0,45000.0,Yes,nan
+593,Student_593,18.0,Female,NT,Nagpur,Gujarat,Savitribai Phule Pune University,B.Sc,IT,1890.0,5.0,9.6,85.0,35000.0,nan,Y
+594,Student_594,200.0,Male,NT,mumbai,Gujarat,SPPU,Btech,Electronics,,4.0,5.6,110.0,65000.0,No,
+595,Student_595,20.0,Female,OBC,Pune,UP,Government Polytechnic Pune,B.Tech ,AI&DS,1890.0,,4.2,75.0,-5000.0,no,nan
+596,Student_596,17.0,F,OBC,Pune,UP,Mumbai University,MBA,,1890.0,4.0,10.8,75.0,90000.0,No,Yes
+597,Student_597,-3.0,,obc,mumbai,,Savitribai Phule Pune University,B.Tech ,AI&DS,2019.0,1.0,,,35000.0,,No
+598,Student_598,18.0,female,SC,,Uttar Pradesh,IIT Bombay,mba,Mechanical,2018.0,,,,90000.0,no,N
+599,Student_599,,female,OPEN,mumbai,,Government Polytechnic Pune,Btech,AI&DS,1890.0,4.0,4.2,55.0,90000.0,Yes,Yes
+600,Student_600,17.0,F,open,mumbai,Maharashtra,Government Polytechnic Pune,mba,AI&DS,2020.0,,7.9,,,No,
+601,Student_601,17.0,F,nan,,Gujarat,IIT Bombay,,Computer,2019.0,3.0,,75.0,120000.0,nan,No
+602,Student_602,200.0,female,OBC,Mumbai,Maharashtra,IIT Bombay,Btech,IT,2019.0,2.0,8.5,75.0,65000.0,nan,Y
+603,Student_603,20.0,Male,SC,PUNE,UP,IIT Bombay,mba,AI&DS,2019.0,5.0,5.6,65.0,-5000.0,yes,Y
+604,Student_604,20.0,Female,open,Nashik,Maharashtra,Government Polytechnic Pune,B.Tech,,2019.0,1.0,9.6,75.0,90000.0,yes,No
+605,Student_605,19.0,F,,mumbai,Karnataka,Mumbai University,MBA,Computer,,5.0,-1.0,,0.0,Yes,N
+606,Student_606,19.0,M,OBC,Nagpur,Kerala,,,,2020.0,2.0,4.2,55.0,35000.0,nan,Yes
+607,Student_607,17.0,F,OPEN,Solapur,Kerala,IIT Bombay,,Mechanical,2022.0,,-1.0,65.0,90000.0,nan,Y
+608,Student_608,22.0,Female,open,,,Savitribai Phule Pune University,Btech,Mechanical,2020.0,2.0,10.8,55.0,-5000.0,Yes,No
+609,Student_609,17.0,nan,,PUNE,Uttar Pradesh,SPPU,mba,Electronics,1890.0,4.0,,85.0,65000.0,No,Y
+610,Student_610,19.0,nan,OPEN,Nagpur,Maharashtra,,BSc,Mechanical,2022.0,3.0,6.8,75.0,35000.0,nan,Y
+611,Student_611,20.0,Female,ST,,Gujarat,Government Polytechnic Pune,B.Sc,,1890.0,2.0,8.5,65.0,,,nan
+612,Student_612,22.0,M,open,mumbai,,Savitribai Phule Pune University,,AIDS,2019.0,5.0,8.5,,45000.0,No,Yes
+613,Student_613,17.0,female,ST,mumbai,,Mumbai University,B.Tech,AI&DS,1890.0,1.0,5.6,55.0,65000.0,No,Y
+614,Student_614,-3.0,Male,,Kolhapur,Gujarat,IIT Bombay,,IT,2020.0,5.0,6.8,-15.0,45000.0,no,
+615,Student_615,17.0,nan,OPEN,Kolhapur,Uttar Pradesh,,B.Tech,,2019.0,5.0,9.6,45.0,120000.0,No,
+616,Student_616,200.0,M,SC,,Maharashtra,,mba,Computer,2018.0,3.0,5.6,55.0,-5000.0,Yes,Yes
+617,Student_617,17.0,M,open,Kolhapur,maharashtra,SPPU,MBA,Electronics,1890.0,2.0,-1.0,55.0,35000.0,nan,
+618,Student_618,22.0,Male,OBC,Nashik,Uttar Pradesh,Savitribai Phule Pune University,B.Tech ,Electronics,2018.0,3.0,7.9,110.0,45000.0,No,No
+619,Student_619,200.0,F,NT,Kolhapur,Gujarat,,,AI&DS,2020.0,4.0,,75.0,0.0,,No
+620,Student_620,20.0,female,nan,Nashik,Karnataka,Government Polytechnic Pune,B.Tech,Computer,2023.0,2.0,4.2,45.0,45000.0,Yes,No
+621,Student_621,18.0,female,OBC,Nashik,Karnataka,,BSc,AIDS,2020.0,,4.2,95.0,-5000.0,Yes,Yes
+622,Student_622,17.0,F,OBC,mumbai,Uttar Pradesh,,,Electronics,2018.0,3.0,,110.0,0.0,,No
+623,Student_623,19.0,Female,,mumbai,Maharashtra,SPPU,Btech,Computer,1890.0,,9.6,65.0,90000.0,no,
+624,Student_624,,M,,Mumbai,Kerala,IIT Bombay,mba,IT,2021.0,1.0,8.5,65.0,65000.0,yes,
+625,Student_625,18.0,nan,ST,Mumbai,maharashtra,Savitribai Phule Pune University,B.Sc,AI&DS,2018.0,,5.6,95.0,,No,Yes
+626,Student_626,-3.0,nan,NT,Pune,Maharashtra,Mumbai University,MBA,,2020.0,1.0,,75.0,65000.0,Yes,Yes
+627,Student_627,18.0,F,OBC,Pune,Maharashtra,Savitribai Phule Pune University,mba,IT,2023.0,1.0,5.6,-15.0,65000.0,,Y
+628,Student_628,19.0,female,ST,PUNE,UP,IIT Bombay,BSc,AI&DS,2022.0,,9.6,45.0,45000.0,no,
+629,Student_629,19.0,Male,nan,Pune,Uttar Pradesh,Savitribai Phule Pune University,B.Tech,Civil,2023.0,1.0,7.9,55.0,,no,Y
+630,Student_630,200.0,F,open,,Karnataka,Savitribai Phule Pune University,MBA,Mechanical,2022.0,4.0,7.9,65.0,65000.0,nan,N
+631,Student_631,17.0,Female,SC,Nagpur,Maharashtra,SPPU,B.Sc,Mechanical,2023.0,1.0,,45.0,35000.0,,
+632,Student_632,21.0,F,,mumbai,Maharashtra,Savitribai Phule Pune University,B.Sc,Electronics,2018.0,2.0,9.6,,-5000.0,,nan
+633,Student_633,21.0,nan,OPEN,PUNE,Karnataka,Mumbai University,B.Tech ,Mechanical,2020.0,3.0,5.6,85.0,35000.0,No,N
+634,Student_634,17.0,female,OBC,mumbai,Karnataka,,Btech,AIDS,1890.0,2.0,-1.0,55.0,45000.0,No,No
+635,Student_635,22.0,nan,ST,Mumbai,Maharashtra,Savitribai Phule Pune University,,,,5.0,-1.0,,45000.0,No,Y
+636,Student_636,21.0,nan,,Nashik,Kerala,Savitribai Phule Pune University,B.Sc,AIDS,2020.0,4.0,9.6,65.0,65000.0,nan,Yes
+637,Student_637,200.0,F,open,Mumbai,Karnataka,,B.Tech ,,1890.0,3.0,6.8,45.0,35000.0,yes,No
+638,Student_638,18.0,F,SC,Nagpur,Uttar Pradesh,Mumbai University,B.Tech,Civil,2022.0,1.0,-1.0,,-5000.0,yes,
+639,Student_639,17.0,M,SC,Nagpur,Gujarat,,MBA,Civil,2023.0,,9.6,65.0,45000.0,No,No
+640,Student_640,200.0,Female,SC,Solapur,Gujarat,Savitribai Phule Pune University,BSc,AI&DS,2022.0,5.0,-1.0,75.0,0.0,,nan
+641,Student_641,18.0,Female,obc,PUNE,UP,,Btech,AI&DS,2022.0,1.0,7.9,95.0,45000.0,No,Yes
+642,Student_642,22.0,female,nan,Mumbai,maharashtra,SPPU,,Computer,2021.0,2.0,9.6,110.0,90000.0,No,N
+643,Student_643,,Male,OBC,Nashik,Karnataka,,MBA,Electronics,2020.0,5.0,,65.0,,nan,nan
+644,Student_644,-3.0,M,open,Mumbai,UP,IIT Bombay,,,2021.0,5.0,10.8,65.0,45000.0,yes,Yes
+645,Student_645,21.0,nan,open,Pune,,IIT Bombay,MBA,AIDS,2019.0,5.0,7.9,65.0,65000.0,no,No
+646,Student_646,17.0,Male,ST,Nagpur,,Savitribai Phule Pune University,B.Tech ,Civil,2018.0,1.0,8.5,-15.0,45000.0,Yes,Y
+647,Student_647,,female,NT,Nagpur,Uttar Pradesh,Savitribai Phule Pune University,BSc,,2022.0,4.0,,65.0,-5000.0,Yes,
+648,Student_648,20.0,M,ST,Solapur,Gujarat,Mumbai University,B.Tech,Electronics,,4.0,7.9,85.0,65000.0,no,
+649,Student_649,19.0,nan,ST,mumbai,maharashtra,SPPU,BSc,Electronics,2020.0,1.0,10.8,45.0,-5000.0,No,nan
+650,Student_650,17.0,F,NT,Nagpur,Gujarat,Savitribai Phule Pune University,B.Sc,IT,2019.0,4.0,-1.0,110.0,35000.0,nan,No
+651,Student_651,18.0,,SC,Kolhapur,Kerala,Government Polytechnic Pune,Btech,Computer,2023.0,5.0,5.6,85.0,0.0,No,No
+652,Student_652,17.0,Female,nan,PUNE,Karnataka,,B.Tech ,AIDS,,3.0,4.2,75.0,35000.0,yes,
+653,Student_653,-3.0,,NT,Nashik,Kerala,,mba,Mechanical,,1.0,7.9,45.0,120000.0,no,No
+654,Student_654,19.0,nan,SC,Nagpur,Gujarat,Savitribai Phule Pune University,BSc,Computer,2023.0,5.0,8.5,-15.0,,no,Y
+655,Student_655,200.0,,NT,PUNE,Maharashtra,,Btech,Civil,2023.0,3.0,4.2,85.0,35000.0,No,
+656,Student_656,18.0,F,OBC,Solapur,Gujarat,Savitribai Phule Pune University,MBA,Computer,2021.0,4.0,5.6,45.0,90000.0,,nan
+657,Student_657,,nan,obc,,UP,Mumbai University,B.Tech ,AI&DS,2020.0,,-1.0,45.0,0.0,,nan
+658,Student_658,21.0,female,NT,Mumbai,Uttar Pradesh,SPPU,,Mechanical,2022.0,,,75.0,120000.0,no,N
+659,Student_659,,F,open,Nagpur,Karnataka,Savitribai Phule Pune University,Btech,IT,2018.0,4.0,10.8,110.0,,nan,No
+660,Student_660,-3.0,Male,,Solapur,Maharashtra,,mba,Electronics,2023.0,5.0,-1.0,75.0,65000.0,No,No
+661,Student_661,18.0,M,obc,Mumbai,Maharashtra,Savitribai Phule Pune University,B.Tech,Computer,2019.0,4.0,4.2,95.0,,nan,Y
+662,Student_662,200.0,M,SC,,,,B.Sc,Computer,2023.0,1.0,6.8,65.0,90000.0,,Y
+663,Student_663,22.0,,ST,Kolhapur,Gujarat,IIT Bombay,B.Tech ,Computer,2023.0,3.0,-1.0,,-5000.0,yes,nan
+664,Student_664,-3.0,female,open,Mumbai,Gujarat,Mumbai University,Btech,IT,2018.0,1.0,-1.0,,0.0,yes,nan
+665,Student_665,,Female,,Nagpur,Gujarat,IIT Bombay,B.Sc,Electronics,2018.0,,-1.0,55.0,120000.0,yes,N
+666,Student_666,18.0,M,,Mumbai,Uttar Pradesh,Savitribai Phule Pune University,B.Tech,AIDS,2023.0,1.0,5.6,,,yes,Yes
+667,Student_667,17.0,M,obc,mumbai,,SPPU,,Computer,2023.0,3.0,6.8,45.0,45000.0,yes,N
+668,Student_668,200.0,,,Kolhapur,Kerala,IIT Bombay,,Civil,,4.0,5.6,-15.0,45000.0,,No
+669,Student_669,17.0,nan,open,Kolhapur,Kerala,Government Polytechnic Pune,BSc,Electronics,2018.0,5.0,7.9,65.0,35000.0,No,N
+670,Student_670,200.0,Male,open,Pune,maharashtra,Government Polytechnic Pune,B.Tech,Mechanical,1890.0,5.0,8.5,95.0,120000.0,no,
+671,Student_671,17.0,Male,ST,Kolhapur,Kerala,SPPU,B.Sc,Mechanical,2022.0,,8.5,,120000.0,no,
+672,Student_672,20.0,nan,ST,Nashik,Karnataka,Mumbai University,BSc,Computer,2021.0,2.0,7.9,110.0,0.0,nan,
+673,Student_673,17.0,F,ST,Solapur,UP,Savitribai Phule Pune University,BSc,AI&DS,1890.0,3.0,10.8,110.0,65000.0,,No
+674,Student_674,21.0,M,NT,Kolhapur,UP,,B.Tech ,AIDS,2019.0,4.0,,95.0,0.0,yes,No
+675,Student_675,17.0,,ST,Nashik,maharashtra,IIT Bombay,MBA,Mechanical,,2.0,8.5,65.0,0.0,No,Y
+676,Student_676,-3.0,Male,NT,Kolhapur,,Mumbai University,,Mechanical,,3.0,5.6,-15.0,90000.0,no,
+677,Student_677,,,obc,mumbai,maharashtra,Mumbai University,MBA,Civil,1890.0,1.0,7.9,65.0,90000.0,nan,Yes
+678,Student_678,19.0,female,OBC,mumbai,UP,,B.Sc,AI&DS,2021.0,,9.6,95.0,-5000.0,No,Yes
+679,Student_679,,Female,obc,Nagpur,Gujarat,Government Polytechnic Pune,MBA,Mechanical,2021.0,5.0,6.8,110.0,65000.0,Yes,nan
+680,Student_680,19.0,Male,,PUNE,Karnataka,SPPU,MBA,AIDS,2022.0,1.0,5.6,45.0,90000.0,Yes,nan
+681,Student_681,17.0,Male,NT,PUNE,,IIT Bombay,MBA,AI&DS,2022.0,,8.5,-15.0,35000.0,nan,N
+682,Student_682,18.0,nan,open,Nagpur,maharashtra,Mumbai University,B.Tech,Electronics,2020.0,1.0,7.9,95.0,90000.0,Yes,nan
+683,Student_683,,Female,nan,PUNE,Karnataka,Government Polytechnic Pune,BSc,IT,2021.0,5.0,10.8,45.0,45000.0,no,No
+684,Student_684,21.0,,obc,Mumbai,UP,Mumbai University,BSc,IT,2023.0,1.0,6.8,95.0,90000.0,no,Y
+685,Student_685,21.0,,NT,Nagpur,,SPPU,B.Tech ,,2019.0,3.0,9.6,95.0,90000.0,yes,Yes
+686,Student_686,18.0,Male,NT,Mumbai,Karnataka,IIT Bombay,BSc,IT,2021.0,4.0,6.8,,-5000.0,No,Yes
+687,Student_687,200.0,Male,ST,Solapur,,Mumbai University,,IT,2018.0,5.0,-1.0,95.0,90000.0,no,N
+688,Student_688,,,OBC,Kolhapur,Uttar Pradesh,Savitribai Phule Pune University,B.Sc,Electronics,2023.0,5.0,5.6,95.0,90000.0,,Yes
+689,Student_689,19.0,M,SC,Solapur,Uttar Pradesh,Mumbai University,MBA,,1890.0,1.0,7.9,95.0,35000.0,no,
+690,Student_690,200.0,Male,NT,,Gujarat,IIT Bombay,B.Tech,Mechanical,2022.0,1.0,4.2,45.0,90000.0,no,Y
+691,Student_691,17.0,,open,Nagpur,Kerala,Mumbai University,B.Tech,AI&DS,2018.0,4.0,8.5,95.0,120000.0,nan,No
+692,Student_692,18.0,M,ST,mumbai,Uttar Pradesh,Mumbai University,B.Tech,AI&DS,2021.0,3.0,10.8,110.0,0.0,no,Yes
+693,Student_693,200.0,nan,SC,Kolhapur,Kerala,Mumbai University,B.Sc,Mechanical,2018.0,1.0,7.9,55.0,0.0,no,No
+694,Student_694,200.0,Female,OPEN,PUNE,UP,IIT Bombay,BSc,Electronics,1890.0,5.0,,95.0,35000.0,No,nan
+695,Student_695,19.0,M,OBC,Solapur,Gujarat,,mba,Electronics,2021.0,3.0,7.9,65.0,65000.0,no,Yes
+696,Student_696,20.0,,obc,mumbai,Maharashtra,Government Polytechnic Pune,,,2022.0,,6.8,45.0,120000.0,Yes,Yes
+697,Student_697,17.0,F,OPEN,PUNE,UP,Government Polytechnic Pune,BSc,Electronics,1890.0,4.0,10.8,55.0,,nan,No
+698,Student_698,17.0,nan,ST,,Karnataka,Savitribai Phule Pune University,mba,Computer,2018.0,5.0,,75.0,35000.0,,Y
+699,Student_699,22.0,Male,OPEN,PUNE,Uttar Pradesh,Savitribai Phule Pune University,MBA,Computer,2018.0,,9.6,45.0,-5000.0,,N
+700,Student_700,-3.0,Male,nan,PUNE,Kerala,Government Polytechnic Pune,mba,AI&DS,2019.0,4.0,,45.0,-5000.0,No,N
+701,Student_701,17.0,,obc,mumbai,Gujarat,Savitribai Phule Pune University,BSc,Civil,,5.0,8.5,-15.0,120000.0,Yes,Y
+702,Student_702,18.0,female,nan,Nashik,Gujarat,SPPU,B.Sc,IT,1890.0,1.0,-1.0,95.0,90000.0,nan,Yes
+703,Student_703,21.0,M,ST,Mumbai,Kerala,SPPU,B.Tech,AIDS,2019.0,4.0,4.2,75.0,-5000.0,,N
+704,Student_704,17.0,Male,nan,Nagpur,maharashtra,,Btech,IT,2019.0,3.0,8.5,55.0,0.0,yes,nan
+705,Student_705,20.0,Female,OPEN,Nashik,maharashtra,Government Polytechnic Pune,B.Tech ,,2019.0,4.0,6.8,-15.0,0.0,Yes,Y
+706,Student_706,19.0,M,open,mumbai,Uttar Pradesh,Mumbai University,,IT,1890.0,3.0,9.6,85.0,90000.0,nan,N
+707,Student_707,20.0,Male,OPEN,PUNE,Maharashtra,Savitribai Phule Pune University,BSc,Mechanical,2023.0,,-1.0,65.0,,yes,
+708,Student_708,22.0,,OPEN,Nashik,Uttar Pradesh,Mumbai University,MBA,Civil,2020.0,4.0,-1.0,65.0,120000.0,Yes,Y
+709,Student_709,19.0,Female,OBC,PUNE,Maharashtra,,MBA,AI&DS,2021.0,4.0,6.8,75.0,90000.0,no,Y
+710,Student_710,17.0,Female,,Pune,maharashtra,SPPU,,Electronics,2018.0,4.0,5.6,45.0,90000.0,,Y
+711,Student_711,-3.0,female,,PUNE,Karnataka,SPPU,BSc,Computer,1890.0,,5.6,55.0,35000.0,yes,Y
+712,Student_712,,F,NT,Kolhapur,Uttar Pradesh,IIT Bombay,Btech,Civil,2022.0,,5.6,-15.0,-5000.0,,
+713,Student_713,,Female,NT,Nashik,Kerala,SPPU,B.Tech ,Mechanical,,1.0,4.2,110.0,35000.0,Yes,
+714,Student_714,17.0,,,Nagpur,UP,Government Polytechnic Pune,BSc,Computer,2019.0,5.0,,95.0,-5000.0,no,nan
+715,Student_715,22.0,female,obc,Pune,Maharashtra,SPPU,B.Tech,,2018.0,5.0,10.8,75.0,45000.0,yes,Y
+716,Student_716,18.0,nan,open,PUNE,maharashtra,IIT Bombay,Btech,IT,2023.0,,9.6,110.0,0.0,no,nan
+717,Student_717,19.0,Male,ST,mumbai,Karnataka,,,Civil,,1.0,-1.0,55.0,120000.0,nan,N
+718,Student_718,200.0,F,ST,Solapur,Uttar Pradesh,,mba,Civil,2021.0,,5.6,45.0,120000.0,nan,Yes
+719,Student_719,20.0,Female,nan,Kolhapur,Maharashtra,Government Polytechnic Pune,BSc,IT,,5.0,6.8,55.0,35000.0,no,nan
+720,Student_720,19.0,Male,ST,Kolhapur,Uttar Pradesh,,B.Tech,,,3.0,9.6,,-5000.0,,No
+721,Student_721,18.0,female,open,PUNE,Gujarat,SPPU,Btech,Civil,2018.0,3.0,4.2,75.0,35000.0,nan,No
+722,Student_722,,female,nan,,maharashtra,IIT Bombay,Btech,Civil,2020.0,,4.2,55.0,120000.0,no,Y
+723,Student_723,22.0,Female,open,Nashik,Maharashtra,Savitribai Phule Pune University,B.Sc,Civil,2022.0,,4.2,65.0,45000.0,No,Yes
+724,Student_724,200.0,M,NT,PUNE,,SPPU,BSc,Electronics,2023.0,2.0,,110.0,90000.0,,No
+725,Student_725,-3.0,Male,open,Kolhapur,Kerala,Mumbai University,B.Tech ,,2018.0,2.0,4.2,110.0,45000.0,Yes,Yes
+726,Student_726,-3.0,,SC,Nagpur,UP,Mumbai University,Btech,IT,2019.0,5.0,6.8,,0.0,,Y
+727,Student_727,-3.0,,OBC,Kolhapur,,Government Polytechnic Pune,B.Tech,Computer,2018.0,4.0,5.6,95.0,-5000.0,No,
+728,Student_728,-3.0,M,,Pune,Gujarat,SPPU,,AIDS,2020.0,2.0,-1.0,65.0,,yes,No
+729,Student_729,-3.0,M,nan,Kolhapur,,Government Polytechnic Pune,B.Tech ,AIDS,2020.0,2.0,6.8,110.0,,No,Yes
+730,Student_730,20.0,Female,nan,,UP,SPPU,B.Sc,Electronics,1890.0,5.0,9.6,75.0,,No,Y
+731,Student_731,18.0,Female,,PUNE,Uttar Pradesh,Savitribai Phule Pune University,Btech,AIDS,2021.0,3.0,5.6,65.0,,no,N
+732,Student_732,17.0,nan,SC,Kolhapur,maharashtra,SPPU,MBA,Electronics,1890.0,1.0,5.6,,65000.0,No,
+733,Student_733,18.0,female,nan,mumbai,,SPPU,MBA,AIDS,2018.0,,,85.0,120000.0,yes,Y
+734,Student_734,-3.0,nan,open,Solapur,Uttar Pradesh,SPPU,B.Tech,AI&DS,2022.0,3.0,5.6,,120000.0,yes,
+735,Student_735,17.0,nan,nan,Nagpur,Karnataka,Mumbai University,B.Tech,Electronics,2022.0,5.0,6.8,110.0,0.0,No,
+736,Student_736,-3.0,,nan,,Uttar Pradesh,Government Polytechnic Pune,mba,IT,2018.0,2.0,-1.0,,45000.0,yes,
+737,Student_737,200.0,,obc,Nagpur,Gujarat,SPPU,,Computer,1890.0,,4.2,65.0,65000.0,No,Y
+738,Student_738,21.0,M,obc,PUNE,Uttar Pradesh,IIT Bombay,B.Tech ,Electronics,1890.0,1.0,,-15.0,45000.0,,nan
+739,Student_739,21.0,F,,,UP,Mumbai University,Btech,Mechanical,2020.0,2.0,9.6,65.0,90000.0,Yes,Yes
+740,Student_740,17.0,,obc,Pune,Maharashtra,SPPU,B.Sc,AIDS,2022.0,3.0,,95.0,35000.0,Yes,Yes
+741,Student_741,22.0,F,OPEN,Kolhapur,UP,Government Polytechnic Pune,BSc,Civil,2018.0,3.0,6.8,45.0,90000.0,No,N
+742,Student_742,20.0,,open,Kolhapur,Uttar Pradesh,Mumbai University,B.Tech ,Mechanical,2021.0,5.0,5.6,65.0,90000.0,No,nan
+743,Student_743,20.0,female,,PUNE,Gujarat,IIT Bombay,MBA,IT,2018.0,4.0,,75.0,45000.0,,Yes
+744,Student_744,,M,,,Uttar Pradesh,SPPU,BSc,Computer,2018.0,4.0,4.2,,45000.0,nan,Y
+745,Student_745,18.0,nan,nan,Nashik,Uttar Pradesh,Mumbai University,Btech,AIDS,2018.0,5.0,8.5,65.0,-5000.0,No,
+746,Student_746,18.0,M,SC,Kolhapur,Kerala,,BSc,Civil,1890.0,5.0,10.8,65.0,65000.0,Yes,N
+747,Student_747,22.0,nan,,Kolhapur,,Mumbai University,B.Tech,Civil,2023.0,,7.9,45.0,120000.0,Yes,Y
+748,Student_748,19.0,,SC,Kolhapur,Gujarat,Savitribai Phule Pune University,B.Tech,Electronics,2019.0,3.0,6.8,75.0,45000.0,No,Yes
+749,Student_749,17.0,M,ST,Nashik,Kerala,Savitribai Phule Pune University,MBA,Computer,1890.0,1.0,6.8,75.0,,no,Yes
+750,Student_750,22.0,female,OBC,Solapur,Gujarat,Savitribai Phule Pune University,,IT,2019.0,5.0,10.8,110.0,65000.0,No,N
+751,Student_751,17.0,F,,mumbai,maharashtra,SPPU,Btech,Computer,2023.0,,5.6,85.0,45000.0,yes,Yes
+752,Student_752,20.0,,SC,Solapur,UP,Savitribai Phule Pune University,B.Tech,Electronics,2023.0,,4.2,95.0,45000.0,no,Yes
+753,Student_753,21.0,nan,,Kolhapur,UP,SPPU,MBA,Computer,,1.0,6.8,,120000.0,nan,N
+754,Student_754,18.0,F,SC,Kolhapur,UP,Mumbai University,mba,AI&DS,2021.0,3.0,-1.0,85.0,,yes,Yes
+755,Student_755,20.0,F,OBC,Solapur,UP,IIT Bombay,B.Tech,,2021.0,3.0,10.8,,0.0,,Y
+756,Student_756,-3.0,,SC,Nashik,UP,,Btech,AIDS,2019.0,5.0,8.5,45.0,45000.0,yes,nan
+757,Student_757,22.0,nan,obc,Kolhapur,maharashtra,Government Polytechnic Pune,B.Tech,AIDS,2022.0,3.0,10.8,65.0,90000.0,Yes,No
+758,Student_758,21.0,,OPEN,PUNE,Uttar Pradesh,Savitribai Phule Pune University,B.Tech ,Computer,2018.0,2.0,5.6,55.0,,,
+759,Student_759,19.0,M,OPEN,Kolhapur,Karnataka,IIT Bombay,B.Tech ,Computer,,4.0,,55.0,65000.0,,nan
+760,Student_760,18.0,Male,ST,Mumbai,Karnataka,IIT Bombay,MBA,AI&DS,1890.0,3.0,10.8,110.0,0.0,no,N
+761,Student_761,20.0,Male,obc,Mumbai,Gujarat,SPPU,mba,Civil,2023.0,5.0,9.6,95.0,35000.0,,Yes
+762,Student_762,20.0,M,open,PUNE,UP,,B.Tech ,Civil,2021.0,,-1.0,65.0,120000.0,yes,N
+763,Student_763,18.0,F,SC,Pune,Kerala,Government Polytechnic Pune,,Civil,2019.0,1.0,6.8,65.0,-5000.0,No,
+764,Student_764,,nan,nan,Solapur,Gujarat,IIT Bombay,B.Tech,AI&DS,2019.0,3.0,6.8,65.0,90000.0,nan,Yes
+765,Student_765,,Male,,Pune,Gujarat,SPPU,B.Tech ,AI&DS,2019.0,3.0,7.9,110.0,-5000.0,No,
+766,Student_766,200.0,Male,,Nashik,Kerala,IIT Bombay,B.Sc,IT,2021.0,,9.6,110.0,35000.0,no,Yes
+767,Student_767,,Female,obc,mumbai,Uttar Pradesh,IIT Bombay,BSc,IT,2021.0,,9.6,85.0,45000.0,,N
+768,Student_768,200.0,female,OBC,Kolhapur,Uttar Pradesh,IIT Bombay,Btech,Civil,2021.0,3.0,,45.0,65000.0,nan,nan
+769,Student_769,18.0,F,OPEN,Pune,Gujarat,SPPU,B.Tech ,IT,2022.0,2.0,-1.0,75.0,,yes,Yes
+770,Student_770,22.0,Female,SC,Pune,maharashtra,,mba,Computer,2021.0,1.0,-1.0,45.0,,,
+771,Student_771,20.0,Male,OBC,Nashik,,Mumbai University,MBA,IT,1890.0,1.0,-1.0,,0.0,nan,Yes
+772,Student_772,,Male,nan,Mumbai,Karnataka,,B.Sc,,1890.0,,6.8,65.0,120000.0,Yes,nan
+773,Student_773,21.0,M,ST,,Gujarat,Government Polytechnic Pune,MBA,AI&DS,2019.0,4.0,7.9,65.0,35000.0,nan,N
+774,Student_774,17.0,Female,,Pune,Karnataka,SPPU,B.Tech,Electronics,2018.0,4.0,6.8,110.0,90000.0,nan,Yes
+775,Student_775,21.0,female,ST,Mumbai,Uttar Pradesh,Mumbai University,,Electronics,2019.0,4.0,-1.0,-15.0,120000.0,,
+776,Student_776,20.0,,NT,Pune,UP,Mumbai University,BSc,Mechanical,2018.0,2.0,9.6,-15.0,45000.0,nan,nan
+777,Student_777,-3.0,Female,OBC,Mumbai,maharashtra,Government Polytechnic Pune,B.Sc,Mechanical,2023.0,3.0,10.8,65.0,,no,N
+778,Student_778,19.0,nan,nan,,Karnataka,Government Polytechnic Pune,B.Tech ,AIDS,2023.0,3.0,10.8,45.0,0.0,yes,nan
+779,Student_779,-3.0,Female,,PUNE,Maharashtra,SPPU,BSc,,2022.0,1.0,4.2,45.0,,Yes,nan
+780,Student_780,20.0,Female,OBC,Kolhapur,maharashtra,SPPU,B.Tech,Computer,,,,95.0,120000.0,yes,Yes
+781,Student_781,19.0,nan,nan,Nagpur,Maharashtra,SPPU,BSc,AI&DS,2019.0,,6.8,65.0,-5000.0,No,
+782,Student_782,18.0,female,open,Pune,Gujarat,,B.Sc,Mechanical,2020.0,5.0,7.9,55.0,90000.0,nan,N
+783,Student_783,,Male,NT,mumbai,Karnataka,Mumbai University,BSc,,2022.0,3.0,8.5,110.0,120000.0,No,N
+784,Student_784,21.0,,NT,PUNE,Kerala,Mumbai University,MBA,IT,2021.0,1.0,4.2,110.0,35000.0,No,No
+785,Student_785,,M,ST,Pune,Kerala,IIT Bombay,B.Tech ,Civil,2021.0,4.0,9.6,65.0,0.0,no,nan
+786,Student_786,200.0,Male,NT,mumbai,Karnataka,SPPU,Btech,,2018.0,3.0,,45.0,120000.0,,Y
+787,Student_787,-3.0,nan,open,Nagpur,Kerala,Mumbai University,B.Tech ,Mechanical,1890.0,5.0,5.6,,65000.0,nan,Yes
+788,Student_788,,M,open,,,Savitribai Phule Pune University,Btech,Civil,,3.0,10.8,,65000.0,No,
+789,Student_789,21.0,nan,SC,Mumbai,UP,Mumbai University,,IT,2021.0,5.0,5.6,110.0,120000.0,,
+790,Student_790,,nan,obc,PUNE,Kerala,,MBA,IT,,2.0,6.8,65.0,45000.0,yes,Yes
+791,Student_791,21.0,,obc,,Maharashtra,SPPU,,Electronics,2019.0,3.0,4.2,85.0,65000.0,nan,
+792,Student_792,22.0,F,open,,,IIT Bombay,B.Tech ,Mechanical,,1.0,5.6,85.0,0.0,no,Y
+793,Student_793,200.0,nan,OPEN,Nagpur,Maharashtra,Savitribai Phule Pune University,MBA,Civil,,3.0,,65.0,,no,No
+794,Student_794,21.0,M,NT,,Kerala,IIT Bombay,B.Sc,Mechanical,2023.0,5.0,7.9,85.0,65000.0,yes,No
+795,Student_795,17.0,Female,,,Maharashtra,Government Polytechnic Pune,,IT,2019.0,4.0,4.2,65.0,65000.0,no,N
+796,Student_796,22.0,F,,Nashik,Kerala,,Btech,AIDS,2021.0,4.0,9.6,85.0,65000.0,No,Yes
+797,Student_797,19.0,,OBC,mumbai,,Government Polytechnic Pune,B.Sc,,1890.0,5.0,8.5,45.0,45000.0,no,No
+798,Student_798,22.0,Male,OPEN,Solapur,UP,SPPU,Btech,IT,2020.0,4.0,7.9,-15.0,,No,
+799,Student_799,21.0,Female,OPEN,Nagpur,UP,IIT Bombay,B.Tech ,Electronics,2020.0,3.0,9.6,110.0,65000.0,no,N
+800,Student_800,22.0,,NT,,Maharashtra,SPPU,BSc,Mechanical,2022.0,,8.5,65.0,0.0,Yes,No
+801,Student_801,18.0,Female,obc,Nashik,Kerala,Mumbai University,,IT,1890.0,4.0,6.8,,65000.0,nan,N
+802,Student_802,200.0,nan,obc,Nagpur,Gujarat,SPPU,MBA,Mechanical,2021.0,,6.8,,45000.0,nan,Yes
+803,Student_803,21.0,female,open,PUNE,Uttar Pradesh,,B.Sc,Electronics,2020.0,2.0,7.9,55.0,90000.0,,No
+804,Student_804,21.0,F,ST,Pune,,Savitribai Phule Pune University,B.Tech,Civil,2021.0,5.0,5.6,110.0,45000.0,Yes,
+805,Student_805,21.0,,NT,,Gujarat,Government Polytechnic Pune,Btech,Electronics,1890.0,1.0,4.2,110.0,120000.0,nan,nan
+806,Student_806,19.0,nan,SC,Nagpur,Uttar Pradesh,,MBA,IT,1890.0,5.0,10.8,55.0,-5000.0,nan,Y
+807,Student_807,-3.0,M,,Pune,Maharashtra,SPPU,Btech,,2022.0,,8.5,95.0,65000.0,No,nan
+808,Student_808,200.0,,NT,,Maharashtra,SPPU,MBA,IT,2021.0,1.0,9.6,55.0,45000.0,no,nan
+809,Student_809,,Male,nan,mumbai,UP,Savitribai Phule Pune University,B.Sc,Mechanical,2023.0,3.0,5.6,110.0,120000.0,No,N
+810,Student_810,,F,open,,Karnataka,Government Polytechnic Pune,B.Tech,Civil,2018.0,2.0,7.9,95.0,120000.0,nan,nan
+811,Student_811,-3.0,Male,NT,Mumbai,,Government Polytechnic Pune,MBA,Mechanical,1890.0,,-1.0,55.0,0.0,Yes,Y
+812,Student_812,17.0,,ST,Solapur,Gujarat,Mumbai University,,Mechanical,,5.0,6.8,95.0,120000.0,no,Y
+813,Student_813,,nan,nan,,Gujarat,Savitribai Phule Pune University,B.Sc,AI&DS,2021.0,2.0,,75.0,90000.0,nan,nan
+814,Student_814,19.0,Male,ST,Kolhapur,Gujarat,Mumbai University,B.Tech ,Electronics,2019.0,4.0,6.8,45.0,120000.0,nan,nan
+815,Student_815,,female,OPEN,Nashik,,Government Polytechnic Pune,B.Tech,,2020.0,1.0,8.5,65.0,90000.0,No,Y
+816,Student_816,-3.0,Female,SC,,Maharashtra,,,IT,2018.0,4.0,8.5,75.0,90000.0,nan,Y
+817,Student_817,21.0,Female,ST,Mumbai,UP,SPPU,MBA,IT,2018.0,4.0,7.9,55.0,45000.0,,N
+818,Student_818,200.0,female,OPEN,Solapur,Uttar Pradesh,IIT Bombay,B.Sc,,2019.0,5.0,8.5,-15.0,120000.0,nan,No
+819,Student_819,-3.0,nan,SC,mumbai,Karnataka,Savitribai Phule Pune University,MBA,Civil,1890.0,2.0,-1.0,75.0,-5000.0,No,nan
+820,Student_820,20.0,Male,obc,mumbai,,SPPU,mba,AI&DS,2019.0,1.0,10.8,45.0,35000.0,No,
+821,Student_821,20.0,Female,nan,Pune,maharashtra,,B.Tech ,,2018.0,2.0,4.2,55.0,120000.0,No,No
+822,Student_822,21.0,female,SC,Mumbai,Kerala,Savitribai Phule Pune University,MBA,,2019.0,3.0,-1.0,75.0,90000.0,,Yes
+823,Student_823,17.0,F,ST,Solapur,Kerala,Government Polytechnic Pune,B.Sc,AIDS,2018.0,1.0,8.5,110.0,-5000.0,nan,No
+824,Student_824,19.0,M,OBC,PUNE,Kerala,Savitribai Phule Pune University,B.Sc,AIDS,2020.0,,,65.0,65000.0,No,Y
+825,Student_825,-3.0,,obc,PUNE,Maharashtra,Government Polytechnic Pune,,Electronics,,4.0,8.5,95.0,45000.0,No,Y
+826,Student_826,-3.0,Male,,Pune,Kerala,Government Polytechnic Pune,,AI&DS,1890.0,5.0,4.2,45.0,120000.0,Yes,Y
+827,Student_827,19.0,,,Solapur,Karnataka,Mumbai University,B.Sc,Electronics,2023.0,3.0,,45.0,65000.0,Yes,Yes
+828,Student_828,22.0,Male,open,Kolhapur,Kerala,Government Polytechnic Pune,B.Tech ,AIDS,2023.0,2.0,,110.0,120000.0,No,Yes
+829,Student_829,,Female,NT,Kolhapur,Uttar Pradesh,IIT Bombay,BSc,IT,1890.0,,,65.0,0.0,No,
+830,Student_830,-3.0,female,SC,Nashik,Gujarat,SPPU,mba,Mechanical,2021.0,1.0,4.2,85.0,90000.0,yes,No
+831,Student_831,17.0,M,ST,Nagpur,Karnataka,Savitribai Phule Pune University,B.Sc,Electronics,2018.0,3.0,4.2,95.0,-5000.0,no,Yes
+832,Student_832,200.0,M,nan,Pune,Kerala,Government Polytechnic Pune,mba,IT,2023.0,,,110.0,-5000.0,No,N
+833,Student_833,20.0,M,open,Pune,Maharashtra,IIT Bombay,B.Tech ,AI&DS,2022.0,1.0,5.6,110.0,0.0,,nan
+834,Student_834,200.0,Female,open,,Kerala,IIT Bombay,Btech,IT,,5.0,6.8,,65000.0,,nan
+835,Student_835,-3.0,F,nan,Nashik,Karnataka,IIT Bombay,mba,IT,2023.0,1.0,8.5,75.0,65000.0,,Y
+836,Student_836,22.0,M,OBC,Nagpur,Kerala,,mba,AI&DS,2021.0,4.0,9.6,-15.0,45000.0,no,nan
+837,Student_837,22.0,F,OBC,,Maharashtra,,B.Tech ,Electronics,2022.0,2.0,10.8,,-5000.0,no,No
+838,Student_838,17.0,female,obc,PUNE,maharashtra,IIT Bombay,B.Tech ,Computer,2019.0,5.0,9.6,-15.0,90000.0,no,N
+839,Student_839,,Female,obc,,Karnataka,Government Polytechnic Pune,mba,AIDS,2018.0,3.0,5.6,85.0,120000.0,,nan
+840,Student_840,21.0,Female,OBC,Pune,Karnataka,Savitribai Phule Pune University,B.Tech,AI&DS,,5.0,7.9,85.0,120000.0,no,Yes
+841,Student_841,18.0,F,,Kolhapur,,Government Polytechnic Pune,B.Tech,Civil,1890.0,3.0,5.6,85.0,-5000.0,no,Y
+842,Student_842,-3.0,F,open,Kolhapur,,Mumbai University,BSc,IT,2021.0,1.0,9.6,110.0,90000.0,yes,Yes
+843,Student_843,20.0,Female,,mumbai,Maharashtra,,BSc,IT,2018.0,2.0,7.9,55.0,35000.0,yes,
+844,Student_844,22.0,female,,Solapur,Uttar Pradesh,SPPU,MBA,IT,2022.0,,-1.0,85.0,-5000.0,No,
+845,Student_845,21.0,Male,,mumbai,,SPPU,,AI&DS,2020.0,,10.8,75.0,65000.0,Yes,Y
+846,Student_846,200.0,Male,,,Maharashtra,IIT Bombay,B.Tech ,IT,2023.0,3.0,8.5,110.0,35000.0,no,Yes
+847,Student_847,20.0,,OBC,PUNE,Kerala,Mumbai University,B.Sc,IT,2018.0,1.0,6.8,55.0,,No,No
+848,Student_848,,nan,NT,PUNE,Karnataka,,B.Sc,Computer,2021.0,,6.8,55.0,35000.0,Yes,Yes
+849,Student_849,,M,,Nashik,Maharashtra,SPPU,B.Sc,Computer,,2.0,6.8,-15.0,90000.0,,nan
+850,Student_850,22.0,F,ST,Nashik,Karnataka,IIT Bombay,BSc,AI&DS,1890.0,,5.6,85.0,35000.0,Yes,
+851,Student_851,19.0,M,,Pune,Kerala,Savitribai Phule Pune University,B.Tech,AIDS,2019.0,1.0,6.8,85.0,-5000.0,no,nan
+852,Student_852,200.0,M,open,PUNE,UP,SPPU,Btech,AIDS,2021.0,1.0,8.5,45.0,45000.0,nan,N
+853,Student_853,200.0,nan,OPEN,Kolhapur,UP,SPPU,BSc,Mechanical,2020.0,5.0,8.5,95.0,65000.0,No,Y
+854,Student_854,,Male,open,Nagpur,UP,,mba,Electronics,2020.0,3.0,5.6,45.0,0.0,,N
+855,Student_855,20.0,F,,Pune,Uttar Pradesh,Government Polytechnic Pune,BSc,,2022.0,2.0,8.5,85.0,,no,nan
+856,Student_856,19.0,female,,Nashik,Karnataka,SPPU,,IT,2023.0,,,95.0,-5000.0,nan,Yes
+857,Student_857,17.0,F,,Solapur,Maharashtra,,BSc,Electronics,,4.0,10.8,95.0,65000.0,,Y
+858,Student_858,21.0,,NT,Nashik,UP,IIT Bombay,mba,,,,8.5,-15.0,65000.0,nan,Yes
+859,Student_859,20.0,nan,OPEN,Mumbai,Maharashtra,Government Polytechnic Pune,Btech,IT,1890.0,4.0,6.8,,35000.0,nan,nan
+860,Student_860,17.0,Male,open,Pune,maharashtra,Savitribai Phule Pune University,BSc,Civil,2020.0,5.0,-1.0,110.0,,,Y
+861,Student_861,18.0,Male,ST,Nashik,Maharashtra,Mumbai University,mba,AI&DS,2018.0,1.0,4.2,110.0,35000.0,nan,Yes
+862,Student_862,17.0,nan,nan,mumbai,UP,IIT Bombay,B.Sc,,2022.0,1.0,-1.0,110.0,90000.0,yes,N
+863,Student_863,20.0,Female,obc,Kolhapur,,Savitribai Phule Pune University,B.Tech,Computer,2019.0,,8.5,85.0,-5000.0,Yes,N
+864,Student_864,19.0,M,OBC,PUNE,Kerala,,B.Sc,Civil,2022.0,5.0,,,,yes,Yes
+865,Student_865,17.0,M,OBC,mumbai,Maharashtra,Government Polytechnic Pune,B.Tech ,AI&DS,2018.0,1.0,10.8,95.0,,no,N
+866,Student_866,22.0,female,SC,,Karnataka,Government Polytechnic Pune,Btech,AIDS,2022.0,,,85.0,-5000.0,no,Y
+867,Student_867,-3.0,Female,open,Nashik,maharashtra,SPPU,B.Tech,Computer,2020.0,3.0,,-15.0,35000.0,nan,nan
+868,Student_868,20.0,F,obc,Solapur,maharashtra,IIT Bombay,B.Sc,IT,2021.0,4.0,6.8,45.0,120000.0,yes,N
+869,Student_869,19.0,F,nan,Solapur,,Government Polytechnic Pune,B.Sc,Computer,2023.0,,7.9,45.0,,nan,N
+870,Student_870,21.0,Female,NT,Pune,Gujarat,IIT Bombay,B.Tech ,IT,2019.0,4.0,8.5,95.0,120000.0,,N
+871,Student_871,22.0,F,OPEN,Pune,Gujarat,,Btech,Civil,2020.0,4.0,4.2,75.0,90000.0,No,
+872,Student_872,18.0,Female,open,Mumbai,Kerala,Savitribai Phule Pune University,B.Tech,Mechanical,1890.0,4.0,7.9,110.0,65000.0,No,No
+873,Student_873,200.0,F,nan,Kolhapur,Uttar Pradesh,SPPU,B.Sc,Mechanical,2019.0,5.0,9.6,85.0,120000.0,No,nan
+874,Student_874,,Female,,Nashik,,Mumbai University,B.Tech ,Computer,2021.0,4.0,5.6,55.0,0.0,no,nan
+875,Student_875,,M,OPEN,mumbai,Karnataka,IIT Bombay,MBA,AIDS,2020.0,4.0,,65.0,90000.0,Yes,nan
+876,Student_876,20.0,Female,nan,mumbai,Maharashtra,Government Polytechnic Pune,B.Tech ,Civil,2018.0,4.0,7.9,110.0,45000.0,,No
+877,Student_877,-3.0,M,SC,Mumbai,maharashtra,IIT Bombay,B.Tech,Civil,2018.0,3.0,5.6,,90000.0,No,nan
+878,Student_878,-3.0,Female,nan,Kolhapur,Karnataka,Savitribai Phule Pune University,,Mechanical,2023.0,5.0,10.8,,90000.0,No,N
+879,Student_879,,female,obc,mumbai,Uttar Pradesh,Government Polytechnic Pune,,Electronics,2023.0,5.0,7.9,75.0,-5000.0,,nan
+880,Student_880,21.0,nan,open,Solapur,UP,IIT Bombay,MBA,AIDS,2023.0,3.0,7.9,,45000.0,yes,
+881,Student_881,200.0,M,open,PUNE,Uttar Pradesh,IIT Bombay,B.Sc,AIDS,2019.0,1.0,8.5,45.0,-5000.0,yes,N
+882,Student_882,21.0,,NT,Pune,maharashtra,Savitribai Phule Pune University,B.Tech ,Computer,2018.0,,4.2,110.0,120000.0,yes,
+883,Student_883,-3.0,Male,SC,Kolhapur,UP,Government Polytechnic Pune,B.Tech ,Civil,2021.0,2.0,5.6,55.0,0.0,,Yes
+884,Student_884,17.0,M,ST,mumbai,maharashtra,Mumbai University,MBA,Mechanical,2018.0,4.0,7.9,95.0,65000.0,no,nan
+885,Student_885,17.0,Female,ST,Mumbai,UP,Mumbai University,B.Sc,Mechanical,2020.0,3.0,7.9,,90000.0,No,Y
+886,Student_886,20.0,Male,,Solapur,,Savitribai Phule Pune University,MBA,Civil,2020.0,5.0,7.9,,90000.0,nan,N
+887,Student_887,22.0,female,OPEN,Mumbai,Gujarat,IIT Bombay,mba,Electronics,2021.0,3.0,7.9,,65000.0,yes,N
+888,Student_888,22.0,female,NT,Nashik,UP,Mumbai University,MBA,Mechanical,2020.0,1.0,-1.0,95.0,45000.0,yes,Y
+889,Student_889,200.0,Male,OPEN,Kolhapur,Kerala,,Btech,Electronics,,1.0,,110.0,35000.0,,No
+890,Student_890,18.0,Female,ST,Kolhapur,Gujarat,Government Polytechnic Pune,B.Sc,Mechanical,2020.0,1.0,-1.0,95.0,35000.0,no,No
+891,Student_891,-3.0,F,SC,Pune,Kerala,Savitribai Phule Pune University,mba,Mechanical,2020.0,3.0,,65.0,120000.0,No,No
+892,Student_892,-3.0,,OPEN,mumbai,Uttar Pradesh,Savitribai Phule Pune University,MBA,Civil,1890.0,2.0,4.2,110.0,65000.0,no,Yes
+893,Student_893,17.0,nan,SC,Kolhapur,Maharashtra,,Btech,Computer,2020.0,3.0,-1.0,85.0,,No,No
+894,Student_894,200.0,Female,OBC,Mumbai,,,BSc,,1890.0,4.0,10.8,95.0,65000.0,Yes,N
+895,Student_895,17.0,,NT,Solapur,maharashtra,Savitribai Phule Pune University,,Mechanical,2019.0,1.0,9.6,75.0,45000.0,no,Y
+896,Student_896,,M,ST,Mumbai,Gujarat,Savitribai Phule Pune University,Btech,IT,2019.0,2.0,4.2,,65000.0,,No
+897,Student_897,18.0,Male,nan,PUNE,Gujarat,IIT Bombay,Btech,,2019.0,4.0,8.5,55.0,90000.0,Yes,nan
+898,Student_898,-3.0,,OBC,Mumbai,Kerala,Government Polytechnic Pune,mba,IT,2023.0,4.0,8.5,,,Yes,nan
+899,Student_899,-3.0,Female,SC,Pune,,Government Polytechnic Pune,B.Sc,Mechanical,2022.0,3.0,10.8,95.0,35000.0,No,Y
+900,Student_900,18.0,nan,ST,Nashik,UP,Government Polytechnic Pune,B.Sc,Computer,2018.0,5.0,4.2,85.0,,nan,
+901,Student_901,22.0,M,open,Pune,,Savitribai Phule Pune University,MBA,Civil,2021.0,4.0,4.2,95.0,120000.0,yes,nan
+902,Student_902,18.0,M,,,Maharashtra,IIT Bombay,,AI&DS,2018.0,1.0,9.6,95.0,-5000.0,,Yes
+903,Student_903,18.0,nan,obc,Kolhapur,UP,Mumbai University,Btech,Civil,2021.0,4.0,9.6,65.0,90000.0,Yes,Yes
+904,Student_904,,nan,open,,UP,Government Polytechnic Pune,B.Tech,Civil,2023.0,2.0,,-15.0,-5000.0,nan,nan
+905,Student_905,20.0,,ST,Nagpur,Uttar Pradesh,Savitribai Phule Pune University,B.Tech,AIDS,,3.0,8.5,110.0,90000.0,No,No
+906,Student_906,,Female,,Pune,Gujarat,SPPU,B.Tech ,AIDS,1890.0,3.0,9.6,75.0,45000.0,Yes,
+907,Student_907,20.0,,,PUNE,maharashtra,Mumbai University,mba,Electronics,2020.0,3.0,9.6,-15.0,-5000.0,No,nan
+908,Student_908,,Female,open,mumbai,Karnataka,IIT Bombay,B.Tech ,IT,2018.0,5.0,5.6,95.0,35000.0,Yes,nan
+909,Student_909,18.0,M,obc,,,SPPU,MBA,,2019.0,2.0,4.2,75.0,120000.0,Yes,N
+910,Student_910,17.0,Male,OPEN,Mumbai,UP,Mumbai University,MBA,AIDS,,5.0,5.6,55.0,-5000.0,no,Y
+911,Student_911,,,SC,Solapur,,IIT Bombay,B.Tech ,,2021.0,5.0,-1.0,85.0,0.0,No,nan
+912,Student_912,,Male,nan,PUNE,,Mumbai University,B.Tech,Computer,,,5.6,55.0,,yes,N
+913,Student_913,17.0,M,ST,mumbai,Uttar Pradesh,Savitribai Phule Pune University,mba,AIDS,2020.0,2.0,8.5,55.0,0.0,yes,N
+914,Student_914,,F,OBC,Solapur,Uttar Pradesh,,Btech,Mechanical,2018.0,2.0,,85.0,35000.0,Yes,Yes
+915,Student_915,17.0,F,NT,,,SPPU,B.Tech,Electronics,2020.0,1.0,9.6,110.0,-5000.0,,Y
+916,Student_916,-3.0,female,nan,Mumbai,,SPPU,B.Tech,Electronics,2019.0,2.0,7.9,110.0,120000.0,Yes,Yes
+917,Student_917,18.0,Female,SC,Pune,maharashtra,Savitribai Phule Pune University,B.Tech,AI&DS,1890.0,2.0,5.6,,35000.0,no,
+918,Student_918,18.0,Female,ST,mumbai,Kerala,SPPU,,Mechanical,2023.0,4.0,,110.0,45000.0,no,N
+919,Student_919,19.0,F,OBC,Mumbai,UP,Mumbai University,B.Tech,Electronics,2020.0,1.0,8.5,75.0,0.0,Yes,No
+920,Student_920,18.0,Female,OPEN,Pune,UP,Government Polytechnic Pune,MBA,IT,,,7.9,110.0,0.0,nan,No
+921,Student_921,20.0,female,obc,Pune,Maharashtra,Government Polytechnic Pune,BSc,,2021.0,2.0,10.8,-15.0,-5000.0,No,No
+922,Student_922,17.0,M,nan,Pune,Karnataka,IIT Bombay,B.Tech ,Mechanical,,3.0,7.9,55.0,,Yes,nan
+923,Student_923,20.0,female,OPEN,Nashik,Maharashtra,Government Polytechnic Pune,B.Sc,IT,2021.0,2.0,-1.0,85.0,35000.0,nan,Y
+924,Student_924,22.0,,OPEN,Mumbai,Karnataka,IIT Bombay,B.Tech,AI&DS,2021.0,5.0,-1.0,55.0,120000.0,yes,Y
+925,Student_925,21.0,Female,SC,,Kerala,Mumbai University,BSc,,2018.0,,4.2,,,nan,nan
+926,Student_926,20.0,Male,open,Mumbai,Maharashtra,Mumbai University,B.Sc,IT,,,9.6,110.0,120000.0,Yes,
+927,Student_927,-3.0,Male,OBC,,Maharashtra,,B.Sc,IT,2022.0,4.0,5.6,,65000.0,yes,
+928,Student_928,18.0,,ST,Solapur,,IIT Bombay,B.Tech ,Computer,2020.0,5.0,6.8,55.0,-5000.0,No,
+929,Student_929,22.0,,OPEN,Solapur,Maharashtra,Government Polytechnic Pune,B.Tech ,Mechanical,1890.0,2.0,4.2,110.0,35000.0,yes,
+930,Student_930,18.0,Female,SC,,Maharashtra,SPPU,,Civil,,2.0,,45.0,,Yes,Yes
+931,Student_931,18.0,Male,open,Kolhapur,,SPPU,Btech,Mechanical,2018.0,1.0,10.8,110.0,,Yes,nan
+932,Student_932,19.0,F,SC,Kolhapur,Kerala,Savitribai Phule Pune University,Btech,,2018.0,5.0,7.9,95.0,45000.0,no,
+933,Student_933,,M,SC,Nagpur,maharashtra,SPPU,,IT,2020.0,4.0,10.8,65.0,,Yes,Yes
+934,Student_934,17.0,M,obc,Pune,maharashtra,IIT Bombay,B.Sc,AI&DS,2021.0,5.0,9.6,65.0,,Yes,N
+935,Student_935,17.0,nan,ST,Pune,UP,Government Polytechnic Pune,mba,,2022.0,4.0,9.6,55.0,90000.0,nan,N
+936,Student_936,-3.0,Male,OPEN,Kolhapur,Karnataka,Mumbai University,Btech,Electronics,2022.0,4.0,-1.0,65.0,-5000.0,No,Yes
+937,Student_937,,Male,OPEN,Kolhapur,Kerala,SPPU,Btech,AIDS,2018.0,3.0,-1.0,95.0,90000.0,No,N
+938,Student_938,17.0,M,open,Nagpur,Gujarat,Government Polytechnic Pune,B.Tech ,,2023.0,1.0,7.9,45.0,35000.0,no,Yes
+939,Student_939,17.0,Female,OPEN,Nagpur,Uttar Pradesh,Mumbai University,MBA,Civil,2021.0,5.0,9.6,75.0,45000.0,No,Yes
+940,Student_940,18.0,M,nan,Solapur,UP,Government Polytechnic Pune,Btech,IT,2022.0,1.0,-1.0,75.0,35000.0,Yes,nan
+941,Student_941,22.0,female,ST,mumbai,Maharashtra,SPPU,BSc,AI&DS,2020.0,2.0,8.5,55.0,90000.0,No,nan
+942,Student_942,18.0,nan,obc,PUNE,Uttar Pradesh,SPPU,mba,Computer,2019.0,4.0,9.6,65.0,35000.0,,N
+943,Student_943,200.0,female,open,Pune,UP,SPPU,B.Tech,Electronics,2023.0,1.0,10.8,45.0,45000.0,,No
+944,Student_944,21.0,Female,NT,PUNE,Uttar Pradesh,Government Polytechnic Pune,B.Tech,Civil,2021.0,4.0,7.9,-15.0,45000.0,,No
+945,Student_945,22.0,Female,,PUNE,,IIT Bombay,B.Tech,Electronics,2020.0,1.0,,,-5000.0,No,N
+946,Student_946,22.0,Male,nan,Pune,Karnataka,Mumbai University,B.Tech,Mechanical,1890.0,5.0,,65.0,35000.0,nan,N
+947,Student_947,18.0,F,nan,Kolhapur,maharashtra,Savitribai Phule Pune University,B.Tech ,Mechanical,2023.0,5.0,9.6,-15.0,90000.0,Yes,nan
+948,Student_948,21.0,,ST,mumbai,Kerala,SPPU,B.Tech ,Computer,,2.0,5.6,55.0,45000.0,No,Y
+949,Student_949,18.0,Female,obc,Pune,,Mumbai University,,Electronics,2020.0,2.0,8.5,45.0,35000.0,Yes,Y
+950,Student_950,22.0,Male,OBC,Pune,Gujarat,Government Polytechnic Pune,Btech,Computer,2018.0,4.0,-1.0,75.0,35000.0,Yes,Y
+951,Student_951,-3.0,Female,obc,mumbai,UP,SPPU,Btech,Mechanical,,5.0,-1.0,75.0,120000.0,nan,
+952,Student_952,17.0,female,SC,PUNE,Gujarat,Government Polytechnic Pune,B.Sc,Civil,,5.0,7.9,75.0,,nan,Y
+953,Student_953,200.0,female,NT,Nagpur,Gujarat,Government Polytechnic Pune,B.Sc,Electronics,,3.0,10.8,45.0,65000.0,no,Y
+954,Student_954,17.0,female,NT,Nagpur,,Savitribai Phule Pune University,,Mechanical,2020.0,1.0,5.6,85.0,90000.0,no,Y
+955,Student_955,17.0,M,ST,mumbai,Kerala,Government Polytechnic Pune,B.Tech,Civil,1890.0,,6.8,65.0,0.0,,Yes
+956,Student_956,-3.0,,open,Kolhapur,Uttar Pradesh,SPPU,mba,Computer,2023.0,4.0,8.5,45.0,,,Y
+957,Student_957,,Male,OBC,Kolhapur,Karnataka,Mumbai University,mba,Computer,2021.0,,6.8,55.0,120000.0,Yes,nan
+958,Student_958,20.0,Male,OPEN,Kolhapur,Karnataka,Government Polytechnic Pune,B.Tech,,1890.0,2.0,-1.0,85.0,90000.0,nan,No
+959,Student_959,21.0,nan,nan,,,Mumbai University,mba,Computer,2023.0,4.0,9.6,95.0,120000.0,nan,No
+960,Student_960,21.0,nan,open,mumbai,Karnataka,SPPU,B.Sc,Civil,2021.0,2.0,10.8,95.0,0.0,No,
+961,Student_961,,female,OPEN,mumbai,,Savitribai Phule Pune University,B.Tech,Mechanical,2021.0,2.0,8.5,45.0,0.0,yes,Y
+962,Student_962,22.0,,ST,mumbai,maharashtra,Government Polytechnic Pune,Btech,Computer,2021.0,,10.8,75.0,-5000.0,,
+963,Student_963,21.0,Female,OPEN,PUNE,Gujarat,IIT Bombay,BSc,AI&DS,,4.0,8.5,,45000.0,nan,Yes
+964,Student_964,,M,,,Maharashtra,IIT Bombay,mba,IT,2018.0,2.0,6.8,75.0,120000.0,Yes,N
+965,Student_965,200.0,M,open,mumbai,Gujarat,Savitribai Phule Pune University,B.Tech,AI&DS,2023.0,4.0,10.8,95.0,45000.0,yes,nan
+966,Student_966,,female,SC,mumbai,Gujarat,SPPU,B.Tech,IT,2023.0,,,55.0,,No,Yes
+967,Student_967,22.0,Male,open,Mumbai,Maharashtra,Government Polytechnic Pune,MBA,Electronics,1890.0,1.0,5.6,55.0,90000.0,yes,Y
+968,Student_968,21.0,female,OPEN,Nagpur,Karnataka,,B.Sc,Electronics,2023.0,3.0,7.9,110.0,-5000.0,yes,
+969,Student_969,18.0,,OPEN,PUNE,UP,IIT Bombay,Btech,Computer,,5.0,10.8,-15.0,120000.0,,No
+970,Student_970,-3.0,,,Solapur,Maharashtra,SPPU,B.Sc,Computer,2018.0,5.0,6.8,65.0,90000.0,Yes,nan
+971,Student_971,17.0,M,open,PUNE,Gujarat,Savitribai Phule Pune University,MBA,Civil,,1.0,7.9,85.0,45000.0,Yes,N
+972,Student_972,22.0,nan,NT,Solapur,Karnataka,Mumbai University,Btech,IT,2020.0,5.0,5.6,55.0,120000.0,Yes,
+973,Student_973,18.0,female,,Pune,Kerala,,,AI&DS,,4.0,7.9,-15.0,120000.0,No,Yes
+974,Student_974,200.0,,NT,Kolhapur,UP,,B.Tech,AIDS,2023.0,1.0,-1.0,110.0,65000.0,,
+975,Student_975,18.0,nan,open,Nashik,UP,,BSc,Computer,2023.0,4.0,,75.0,45000.0,nan,No
+976,Student_976,21.0,F,OBC,PUNE,Karnataka,Government Polytechnic Pune,B.Sc,Computer,2019.0,3.0,7.9,110.0,-5000.0,nan,No
+977,Student_977,20.0,M,obc,Solapur,,SPPU,,Electronics,2020.0,,8.5,95.0,65000.0,,Y
+978,Student_978,17.0,F,nan,Nagpur,maharashtra,IIT Bombay,MBA,Computer,,3.0,5.6,65.0,45000.0,yes,Y
+979,Student_979,,Male,OBC,Nagpur,Kerala,Government Polytechnic Pune,BSc,Computer,,,,85.0,65000.0,,No
+980,Student_980,-3.0,,OPEN,mumbai,UP,Mumbai University,,Computer,1890.0,,6.8,-15.0,65000.0,Yes,nan
+981,Student_981,17.0,female,open,PUNE,maharashtra,IIT Bombay,MBA,Civil,1890.0,1.0,9.6,,,yes,nan
+982,Student_982,22.0,M,,Nagpur,Karnataka,Government Polytechnic Pune,B.Tech,IT,,2.0,,75.0,65000.0,Yes,N
+983,Student_983,200.0,,SC,Nagpur,maharashtra,Mumbai University,MBA,Computer,1890.0,2.0,8.5,,120000.0,Yes,N
+984,Student_984,17.0,F,,Nashik,Uttar Pradesh,IIT Bombay,Btech,Computer,2023.0,3.0,,95.0,65000.0,nan,nan
+985,Student_985,22.0,F,OBC,Nashik,,Savitribai Phule Pune University,B.Tech ,Civil,2020.0,1.0,-1.0,55.0,0.0,Yes,Yes
+986,Student_986,200.0,nan,NT,Nagpur,UP,Mumbai University,MBA,Mechanical,2022.0,3.0,7.9,65.0,45000.0,no,nan
+987,Student_987,17.0,female,OPEN,Kolhapur,Uttar Pradesh,IIT Bombay,mba,AI&DS,2019.0,2.0,10.8,85.0,0.0,Yes,No
+988,Student_988,17.0,Female,SC,Kolhapur,UP,Mumbai University,mba,,2019.0,2.0,8.5,95.0,65000.0,yes,Y
+989,Student_989,19.0,F,nan,Kolhapur,maharashtra,Government Polytechnic Pune,B.Sc,Computer,2022.0,,7.9,75.0,-5000.0,nan,Yes
+990,Student_990,19.0,Male,OPEN,Solapur,Karnataka,Savitribai Phule Pune University,,Computer,2022.0,2.0,7.9,95.0,35000.0,No,Yes
+991,Student_991,18.0,nan,ST,Nagpur,Uttar Pradesh,IIT Bombay,mba,AI&DS,2018.0,5.0,7.9,75.0,45000.0,No,No
+992,Student_992,21.0,M,OPEN,mumbai,Uttar Pradesh,Government Polytechnic Pune,BSc,AI&DS,2021.0,,5.6,,45000.0,no,
+993,Student_993,19.0,Female,OPEN,Nagpur,Uttar Pradesh,IIT Bombay,mba,AIDS,2019.0,2.0,6.8,55.0,-5000.0,No,nan
+994,Student_994,-3.0,,ST,Pune,maharashtra,IIT Bombay,mba,AIDS,2020.0,4.0,10.8,95.0,-5000.0,yes,N
+995,Student_995,22.0,F,ST,Pune,UP,IIT Bombay,B.Sc,Electronics,2021.0,4.0,8.5,75.0,65000.0,No,nan
+996,Student_996,19.0,nan,OBC,mumbai,Gujarat,SPPU,,AI&DS,2020.0,5.0,,45.0,,nan,Y
+997,Student_997,18.0,nan,obc,Mumbai,Uttar Pradesh,Government Polytechnic Pune,mba,AIDS,1890.0,3.0,6.8,,65000.0,No,Yes
+998,Student_998,-3.0,F,nan,mumbai,maharashtra,Mumbai University,B.Tech ,Computer,2023.0,3.0,-1.0,45.0,120000.0,yes,N
+999,Student_999,19.0,Male,OBC,Pune,Kerala,Mumbai University,B.Tech,Computer,2023.0,,5.6,75.0,45000.0,yes,Yes
+1000,Student_1000,-3.0,M,nan,Nashik,,Mumbai University,,AI&DS,2020.0,,5.6,45.0,,,
